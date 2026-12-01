@@ -1,10 +1,2021 @@
-<!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Quantum Core: educación y divulgación química en español."><title>Quantum Core | La química, sin barreras</title><link rel="icon" href="/Quantum-Core-Cup/quantum-core.png"><link rel="stylesheet" href="estilos.css"></head><body>
-<header><div class="wrap"><a class="brand" href="#inicio"><img src="/Quantum-Core-Cup/quantum-core.png" alt="">QUANTUM CORE</a><button class="menu" aria-controls="nav" aria-expanded="false">Menú</button><nav id="nav" aria-label="Navegación principal"><a href="#nosotros">Nosotros</a><a href="#equipo">Equipo</a><a href="#proyectos">Proyectos</a><a href="#novedades">Novedades</a><a href="#contacto">Contacto</a></nav></div></header>
-<main id="inicio"><div class="hero"><div class="wrap"><div><div class="eyebrow">Educación y divulgación científica</div><h1>La química,<br><span>sin barreras.</span></h1><p>Acercamos el conocimiento químico en español, desde sus fundamentos hasta contenidos avanzados. Aprender ciencia debe ser una oportunidad al alcance de todos.</p><div class="actions"><a class="btn" href="#novedades">Explorar contenido</a><a class="btn alt" href="#nosotros">Conócenos</a></div></div><img class="hero-logo" src="/Quantum-Core-Cup/quantum-core.png" alt="Logotipo oficial de Quantum Core"></div></div>
-<section id="nosotros"><div class="wrap"><div class="eyebrow">Nuestra identidad</div><h2>Conocimiento abierto, curiosidad compartida.</h2><p class="lead">Quantum Core nace de la necesidad de ampliar el acceso a la química más allá del nivel preuniversitario. Gran parte del material especializado se encuentra en inglés; buscamos reducir esa barrera a través de contenidos en español y plataformas de uso cotidiano.</p><div class="grid"><article class="tile"><h3>Misión</h3><p>Facilitar el acceso al conocimiento químico en español mediante recursos educativos accesibles, rigurosos y atractivos, impulsando la participación científica.</p></article><article class="tile"><h3>Visión</h3><p>Consolidarnos como una organización referente en divulgación y educación química en Latinoamérica, con una comunidad colaborativa y proyección internacional.</p></article></div><h3 style="margin-top:30px">Nuestros valores</h3><div class="values"><span>Curiosidad científica</span><span>Rigor y responsabilidad</span><span>Accesibilidad</span><span>Colaboración</span><span>Compromiso</span><span>Integridad</span><span>Respeto e inclusión</span></div></div></section>
 
-<section class="soft" id="equipo"><div class="wrap"><div class="eyebrow">Nuestra comunidad</div><h2>El equipo detrás de Quantum Core.</h2><p class="lead">Personas unidas por el interés en la química, la educación y la divulgación científica.</p><div class="team" id="team"></div></div></section><section id="proyectos"><div class="wrap"><div class="eyebrow">Iniciativas</div><h2>Nuestros proyectos.</h2><article class="feature"><img src="/Quantum-Core-Cup/qqc-color.png" alt="Logotipo oficial de Quantum Core Cup"><div><div class="eyebrow">Olimpiada de química · Edición 2027</div><h3 style="font-size:32px">Quantum Core Cup</h3><p>Una competencia de química para estudiantes de Iberoamérica, con tres categorías y desafíos de dificultad progresiva.</p><a class="btn" href="/Quantum-Core-Cup/">Conocer la competencia →</a></div></article><div class="grid"><article class="tile"><h3>Curiosidad química de la semana</h3><p>Datos, fenómenos y aplicaciones que invitan a explorar la química.</p><p><a href="https://www.instagram.com/quantumcore_2025/">Ver publicaciones</a></p></article><article class="tile"><h3>Entrenamiento para la OPQ</h3><p>Ejercicios y desafíos orientados al razonamiento y la resolución de problemas olímpicos.</p><p><a href="https://www.instagram.com/quantumcore_2025/">Explorar nuestro contenido</a></p></article></div></div></section>
-<section class="soft" id="novedades"><div class="wrap"><div class="eyebrow">En nuestras redes</div><h2>Novedades de Quantum Core.</h2><div class="grid"><article class="tile"><div class="num">INSTAGRAM</div><h3>Publicaciones y novedades</h3><p>Curiosidades químicas, desafíos y anuncios de nuestras actividades.</p><p><a href="https://www.instagram.com/quantumcore_2025/">Ver Instagram →</a></p><div id="instagram-posts"></div></article><article class="tile"><div class="num">YOUTUBE</div><h3>Aprende con nuestros videos</h3><p>Explora nuestro contenido audiovisual de química.</p><p><a href="https://www.youtube.com/channel/UCrTZycLzpES6k3M2YcFCOWw">Ver YouTube →</a></p><div id="youtube-posts"></div></article></div></div></section><section id="comunidad"><div class="wrap split"><div><div class="eyebrow">Comunidad y alianzas</div><h2>Construyamos ciencia juntos.</h2><p>Buscamos conectar estudiantes, divulgadores, docentes y personas interesadas en la química para compartir conocimientos y desarrollar iniciativas educativas.</p></div><div class="tile"><h3>Colabora con Quantum Core</h3><p>Si tienes una propuesta académica, educativa o de colaboración institucional, escríbenos.</p><div class="actions"><a class="btn" href="mailto:quantumcore2025@gmail.com">Contactar al equipo</a></div></div></div></section></main>
-<footer id="contacto"><div class="wrap"><div class="split"><div><h3>Quantum Core</h3><p>Educación y divulgación química en español.</p></div><div><h3>Canales oficiales</h3><div class="links"><a href="https://www.instagram.com/quantumcore_2025/">Instagram</a><a href="https://www.youtube.com/channel/UCrTZycLzpES6k3M2YcFCOWw">YouTube</a></div><p><a href="mailto:quantumcore2025@gmail.com">quantumcore2025@gmail.com</a></p></div></div><div class="fine">Quantum Core · Sitio institucional</div></div></footer>
-<script>const m=document.querySelector('.menu'),n=document.querySelector('#nav');m.addEventListener('click',()=>{m.setAttribute('aria-expanded',String(n.classList.toggle('open')))});n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');m.setAttribute('aria-expanded','false')}));</script><script src="equipo.js"></script><script src="novedades.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#062442">
+
+<meta name="description"
+      content="Quantum Core es una organización de divulgación científica y educativa dedicada a promover el aprendizaje de la química y la participación científica.">
+
+<title>Quantum Core | Divulgación científica y educación</title>
+
+<link rel="icon"
+      type="image/png"
+      href="Quantum-Core-Cup/quantum-core.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet">
+
+<style>
+
+/* IDENTIDAD VISUAL */
+
+:root {
+    --navy: #062442;
+    --navy-dark: #04182E;
+    --blue: #0755AD;
+    --cyan: #00A5C8;
+    --orange: #F07824;
+    --white: #FFFFFF;
+    --light: #F4F7FB;
+    --pale: #EAF2FA;
+    --text: #263B50;
+    --muted: #607185;
+    --border: #DCE5EF;
+    --shadow: 0 8px 30px rgba(6,36,66,.07);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    margin: 0;
+    font-family: "Roboto", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    color: var(--text);
+    background: white;
+}
+
+h1, h2, h3, h4 {
+    font-family: "Montserrat", Arial, sans-serif;
+    line-height: 1.25;
+    color: var(--navy);
+    margin-top: 0;
+}
+
+h2 {
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    letter-spacing: -.8px;
+    margin-bottom: 18px;
+}
+
+p {
+    margin-top: 0;
+}
+
+a {
+    text-decoration: none;
+    color: var(--blue);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+button {
+    font: inherit;
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+    outline: 3px solid var(--orange);
+    outline-offset: 4px;
+}
+
+.wrap {
+    width: min(1180px, 91%);
+    margin: auto;
+}
+
+.section {
+    padding: 75px 0;
+}
+
+.soft {
+    background: var(--light);
+}
+
+.kicker {
+    color: var(--blue);
+    font-family: "Montserrat", sans-serif;
+    font-size: .74rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.8px;
+    margin-bottom: 12px;
+}
+
+.lead {
+    color: var(--muted);
+    max-width: 780px;
+}
+
+.line {
+    width: 65px;
+    height: 4px;
+    border-radius: 5px;
+    background: var(--orange);
+    margin: 22px 0;
+}
+
+/* NAVEGACIÓN */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: white;
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 80px;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--navy);
+}
+
+.brand img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.brand strong {
+    display: block;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 800;
+    font-size: .95rem;
+}
+
+.brand small {
+    display: block;
+    color: var(--blue);
+    font-size: .72rem;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+nav a {
+    font-size: .87rem;
+    font-weight: 700;
+    color: var(--navy);
+    white-space: nowrap;
+}
+
+nav a:hover {
+    color: var(--blue);
+}
+
+.menu-button {
+    display: none;
+    padding: 8px 14px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--navy);
+    background: white;
+    cursor: pointer;
+}
+
+/* BOTONES */
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 26px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    padding: 12px 22px;
+    font-size: .9rem;
+    font-weight: 700;
+    transition: background .2s, transform .2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    color: white;
+    background: var(--blue);
+}
+
+.btn-primary:hover {
+    background: #06468E;
+    color: white;
+}
+
+.btn-outline {
+    color: var(--navy);
+    border-color: var(--navy);
+}
+
+.btn-outline:hover {
+    background: var(--navy);
+    color: white;
+}
+
+.btn-light {
+    color: var(--navy);
+    background: white;
+}
+
+.btn-light:hover {
+    background: var(--pale);
+}
+
+.btn-ghost {
+    color: white;
+    border-color: rgba(255,255,255,.55);
+}
+
+.btn-ghost:hover {
+    background: rgba(255,255,255,.12);
+}
+
+/* PORTADA */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    padding: 80px 0;
+    color: white;
+    background:
+        radial-gradient(
+            ellipse at 85% 45%,
+            #124F88 0%,
+            transparent 50%
+        ),
+        linear-gradient(
+            120deg,
+            #04182E 0%,
+            #062442 65%,
+            #083765 100%
+        );
+    border-bottom: 4px solid var(--cyan);
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 45px;
+    align-items: center;
+    position: relative;
+}
+
+.hero .kicker {
+    color: #81DDF0;
+}
+
+.hero h1 {
+    color: white;
+    font-size: clamp(2.7rem, 5.5vw, 4.8rem);
+    font-weight: 800;
+    letter-spacing: -2px;
+    line-height: 1.12;
+    margin-bottom: 18px;
+}
+
+.hero h1 span {
+    display: block;
+    color: #63D2EA;
+}
+
+.hero p {
+    color: #D6E4F2;
+    max-width: 590px;
+}
+
+.hero .subtitle {
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.hero-logo {
+    display: flex;
+    justify-content: center;
+}
+
+.hero-logo img {
+    width: min(100%, 460px);
+    aspect-ratio: 1;
+    object-fit: contain;
+    height: auto;
+}
+
+.hero-note {
+    font-size: .82rem;
+    margin-top: 25px;
+    margin-bottom: 0;
+}
+
+/* PRESENTACIÓN */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.identity-box {
+    padding: 30px;
+    border-radius: 10px;
+    background: var(--pale);
+    border-left: 4px solid var(--cyan);
+}
+
+.identity-box p:last-child {
+    margin-bottom: 0;
+}
+
+.identity-box h3 {
+    font-size: 1.3rem;
+}
+
+.two-grid {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 22px;
+}
+
+.three-grid {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 26px;
+    box-shadow: var(--shadow);
+}
+
+.card h3 {
+    font-size: 1.3rem;
+}
+
+.card p:last-child {
+    margin-bottom: 0;
+}
+
+.mission-grid {
+    margin-top: 35px;
+}
+
+.mission-grid .card {
+    border-top: 4px solid var(--blue);
+}
+
+.mission-grid .card:nth-child(2) {
+    border-top-color: var(--cyan);
+}
+
+.card-label {
+    display: block;
+    font-family: "Montserrat", sans-serif;
+    font-size: .7rem;
+    font-weight: 800;
+    color: var(--blue);
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+/* VALORES */
+
+.values {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 17px;
+    margin-top: 30px;
+}
+
+.value {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 22px;
+}
+
+.value-number {
+    font-family: "Montserrat", sans-serif;
+    color: var(--blue);
+    font-size: 1.1rem;
+    font-weight: 800;
+}
+
+.value h3 {
+    font-size: 1.05rem;
+    margin: 12px 0;
+}
+
+.value p {
+    font-size: .88rem;
+    color: var(--muted);
+    margin: 0;
+}
+
+/* PROYECTOS */
+
+.featured-project {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 35px;
+    align-items: center;
+    padding: 38px;
+    background: linear-gradient(
+        120deg,
+        #FFFFFF,
+        #EAF5F0
+    );
+    border: 1px solid #CEE4DC;
+    border-left: 5px solid #008D73;
+    border-radius: 14px;
+    margin: 28px 0 22px;
+}
+
+.featured-project h3 {
+    font-size: clamp(1.5rem,3vw,2.3rem);
+    margin: 10px 0 16px;
+    color: #082E58;
+}
+
+.featured-project .card-label {
+    color: #006C59;
+}
+
+.featured-project img {
+    width: min(100%, 250px);
+    aspect-ratio: 1;
+    object-fit: contain;
+    margin: auto;
+}
+
+.qcc-btn {
+    background: #006C59;
+    color: white;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card a {
+    font-weight: 700;
+    margin-top: auto;
+}
+
+.project-card p {
+    color: var(--muted);
+    font-size: .92rem;
+}
+
+/* REDES Y CONTENIDO */
+
+.social-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin: 35px 0 24px;
+    flex-wrap: wrap;
+}
+
+.social-heading h3 {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+
+.social-heading p {
+    color: var(--muted);
+    font-size: .9rem;
+    margin: 0;
+}
+
+.social-name {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+
+.social-icon {
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.social-icon svg {
+    width: 25px;
+    height: 25px;
+}
+
+.youtube-icon {
+    background: #FDEBEC;
+    color: #C92424;
+}
+
+.instagram-icon {
+    background: #F8EAF3;
+    color: #AB3176;
+}
+
+.video-card {
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: white;
+    box-shadow: var(--shadow);
+}
+
+.video-card iframe {
+    width: 100%;
+    aspect-ratio: 16/9;
+    border: 0;
+    display: block;
+    background: var(--navy);
+}
+
+.video-info {
+    padding: 20px;
+}
+
+.video-info h3 {
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+.video-info p {
+    font-size: .87rem;
+    color: var(--muted);
+}
+
+.video-info a {
+    font-size: .85rem;
+    font-weight: 700;
+}
+
+.instagram-grid {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 22px;
+}
+
+.instagram-card {
+    padding: 20px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.instagram-card h3 {
+    font-size: 1rem;
+    margin: 15px 0 10px;
+}
+
+.instagram-card a {
+    font-size: .85rem;
+    font-weight: 700;
+}
+
+.instagram-media {
+    min-width: 0 !important;
+    max-width: 100% !important;
+}
+
+.channel-card {
+    padding: 30px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.channel-card h3 {
+    font-size: 1.25rem;
+}
+
+.channel-card p {
+    color: var(--muted);
+    max-width: 650px;
+}
+
+.social-divider {
+    border: 0;
+    border-top: 1px solid var(--border);
+    margin: 45px 0 20px;
+}
+
+/* EQUIPO */
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.member {
+    text-align: center;
+    padding: 28px 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: white;
+    box-shadow: var(--shadow);
+}
+
+.member-avatar {
+    width: 74px;
+    height: 74px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    margin: 0 auto 16px;
+    background: var(--pale);
+    color: var(--blue);
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+.member h3 {
+    font-size: 1rem;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+/* CONTACTO */
+
+.contact {
+    background: var(--navy);
+    color: #D7E6F5;
+}
+
+.contact h2 {
+    color: white;
+}
+
+.contact .kicker {
+    color: #81DDF0;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.contact-box {
+    border: 1px solid rgba(255,255,255,.2);
+    background: rgba(255,255,255,.05);
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.contact-box h3 {
+    color: white;
+    font-size: 1.1rem;
+}
+
+.contact-box a {
+    color: #A4E8F4;
+    display: block;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background: var(--navy-dark);
+    color: #C6D5E5;
+    padding: 40px 0 18px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 30px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.footer-brand img {
+    width: 95px;
+    height: 95px;
+    flex-shrink: 0;
+    object-fit: contain;
+}
+
+footer h3 {
+    color: white;
+    font-size: 1rem;
+    margin-bottom: 13px;
+}
+
+footer p,
+footer a {
+    font-size: .84rem;
+}
+
+footer a {
+    color: #C6D5E5;
+    display: block;
+    margin-bottom: 6px;
+    overflow-wrap: anywhere;
+}
+
+footer a:hover {
+    color: #81DDF0;
+}
+
+.copyright {
+    margin-top: 30px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255,255,255,.13);
+    font-size: .78rem;
+    text-align: center;
+}
+
+/* TABLETS Y CELULARES */
+
+@media(max-width: 1050px) {
+
+    .menu-button {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: white;
+        padding: 22px 5%;
+        box-shadow: var(--shadow);
+        border-bottom: 1px solid var(--border);
+    }
+
+    nav.open {
+        display: flex;
+        align-items: stretch;
+        flex-direction: column;
+        gap: 16px;
+    }
+}
+
+@media(max-width: 760px) {
+
+    .hero-grid,
+    .about-grid,
+    .two-grid,
+    .three-grid,
+    .featured-project,
+    .instagram-grid,
+    .contact-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 40px 0;
+        text-align: center;
+    }
+
+    .hero-grid {
+        gap: 25px;
+    }
+
+    .hero-logo {
+        grid-row: 1;
+    }
+
+    .hero-logo img {
+        width: min(100%, 275px);
+    }
+
+    .hero h1 {
+        font-size: 2.7rem;
+        letter-spacing: -1px;
+    }
+
+    .hero .line {
+        margin: 20px auto;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
+    .section {
+        padding: 45px 0;
+    }
+
+    .values,
+    .team-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        gap: 12px;
+    }
+
+    .member {
+        padding: 23px 12px;
+    }
+
+    .member h3 {
+        font-size: .88rem;
+    }
+
+    .featured-project {
+        padding: 25px;
+    }
+
+    .featured-project img {
+        grid-row: 1;
+        width: 185px;
+    }
+
+    .brand img {
+        width: 48px;
+        height: 48px;
+    }
+
+    .brand strong {
+        font-size: .8rem;
+    }
+
+    .brand small {
+        font-size: .65rem;
+    }
+
+    .navbar {
+        min-height: 70px;
+    }
+}
+
+@media(max-width: 380px) {
+    .values,
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVEGACIÓN -->
+
+<header>
+    <div class="wrap navbar">
+
+        <a class="brand" href="#inicio">
+
+            <img src="Quantum-Core-Cup/quantum-core.png"
+                 alt="Logotipo de Quantum Core"
+                 width="60" height="60">
+
+            <div>
+                <strong>QUANTUM CORE</strong>
+                <small>Ciencia y educación</small>
+            </div>
+
+        </a>
+
+        <button class="menu-button"
+                id="menu"
+                aria-controls="nav"
+                aria-expanded="false">
+            Menú
+        </button>
+
+        <nav id="nav">
+            <a href="#nosotros">Nosotros</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#contenido">Contenido</a>
+            <a href="#equipo">Equipo</a>
+            <a class="btn btn-primary"
+               href="#contacto">Contacto</a>
+        </nav>
+
+    </div>
+</header>
+
+<main id="inicio">
+
+<!-- PORTADA -->
+
+<section class="hero">
+
+    <div class="wrap hero-grid">
+
+        <div>
+
+            <p class="kicker">
+                Divulgación científica y educación
+            </p>
+
+            <h1>
+                Quantum
+                <span>Core</span>
+            </h1>
+
+            <p class="subtitle">
+                La química, al alcance de todos.
+            </p>
+
+            <div class="line"></div>
+
+            <p>
+                Acercamos el conocimiento químico
+                a estudiantes y entusiastas de la ciencia,
+                promoviendo la curiosidad, el aprendizaje
+                y la participación científica en español.
+            </p>
+
+            <div class="buttons">
+
+                <a class="btn btn-light"
+                   href="#proyectos">
+                    Nuestros proyectos
+                </a>
+
+                <a class="btn btn-ghost"
+                   href="#equipo">
+                    Conoce al equipo
+                </a>
+
+            </div>
+
+            <p class="hero-note">
+                Una comunidad científica y educativa
+                fundada en 2025.
+            </p>
+
+        </div>
+
+        <div class="hero-logo">
+
+            <img src="Quantum-Core-Cup/quantum-core.png"
+                 alt="Logotipo oficial de Quantum Core"
+                 width="460" height="460">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- IDENTIDAD -->
+
+<section class="section" id="nosotros">
+
+    <div class="wrap">
+
+        <div class="about-grid">
+
+            <div>
+
+                <p class="kicker">
+                    Nuestra identidad
+                </p>
+
+                <h2>Quiénes somos</h2>
+
+                <div class="line"></div>
+
+                <p>
+                    Quantum Core es una organización de
+                    divulgación científica y educativa
+                    integrada por personas interesadas
+                    en la química y la educación.
+                </p>
+
+                <p>
+                    Trabajamos para comunicar conocimientos
+                    científicos de manera clara, rigurosa
+                    y accesible, promoviendo espacios de
+                    aprendizaje y participación mediante
+                    actividades académicas y proyectos
+                    educativos.
+                </p>
+
+                <p>
+                    Buscamos acercar a los estudiantes
+                    conocimientos de química que van
+                    más allá de los contenidos escolares
+                    y preuniversitarios, facilitando
+                    el acceso a recursos académicos
+                    en español.
+                </p>
+
+            </div>
+
+            <aside class="identity-box">
+
+                <h3>Qué representamos</h3>
+
+                <p>
+                    Representamos el conocimiento
+                    y la capacidad de transformar
+                    el aprendizaje en oportunidades
+                    de crecimiento.
+                </p>
+
+                <p>
+                    Creemos en una ciencia que se comparte,
+                    se construye colectivamente y permite
+                    comprender mejor el mundo.
+                </p>
+
+            </aside>
+
+        </div>
+
+        <div class="two-grid mission-grid">
+
+            <article class="card">
+
+                <span class="card-label">
+                    NUESTRO PROPÓSITO
+                </span>
+
+                <h3>Misión</h3>
+
+                <p>
+                    Acercar la química a estudiantes
+                    y al público interesado mediante
+                    la divulgación científica y el
+                    desarrollo de actividades e
+                    iniciativas académicas que promuevan
+                    la curiosidad y la participación
+                    científica activa, contribuyendo
+                    a la formación de una comunidad
+                    comprometida con el conocimiento
+                    y su difusión responsable.
+                </p>
+
+            </article>
+
+            <article class="card">
+
+                <span class="card-label">
+                    NUESTRA PROYECCIÓN
+                </span>
+
+                <h3>Visión</h3>
+
+                <p>
+                    Consolidarnos como una organización
+                    de divulgación científica y educación
+                    reconocida a nivel internacional,
+                    especialmente en Latinoamérica,
+                    por nuestra contribución a la difusión
+                    de la química y el desarrollo de
+                    una comunidad colaborativa que inspire
+                    a nuevas generaciones a explorar
+                    y participar en el ámbito científico.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- VALORES -->
+
+<section class="section soft" id="valores">
+
+    <div class="wrap">
+
+        <p class="kicker">
+            Principios institucionales
+        </p>
+
+        <h2>Nuestros valores</h2>
+
+        <p class="lead">
+            Los principios que orientan nuestras
+            actividades y nuestra forma de construir
+            una comunidad científica.
+        </p>
+
+        <div class="values">
+
+            <article class="value">
+                <span class="value-number">01</span>
+                <h3>Curiosidad científica</h3>
+                <p>
+                    Las preguntas y el deseo de comprender
+                    son el punto de partida del aprendizaje.
+                </p>
+            </article>
+
+            <article class="value">
+                <span class="value-number">02</span>
+                <h3>Rigor y responsabilidad</h3>
+                <p>
+                    Promovemos contenidos fundamentados
+                    en información confiable y verificable.
+                </p>
+            </article>
+
+            <article class="value">
+                <span class="value-number">03</span>
+                <h3>Accesibilidad</h3>
+                <p>
+                    El conocimiento debe estar al alcance
+                    de todas las personas.
+                </p>
+            </article>
+
+            <article class="value">
+                <span class="value-number">04</span>
+                <h3>Colaboración</h3>
+                <p>
+                    Valoramos el intercambio de conocimientos
+                    y la construcción colectiva del aprendizaje.
+                </p>
+            </article>
+
+            <article class="value">
+                <span class="value-number">05</span>
+                <h3>Compromiso</h3>
+                <p>
+                    Asumimos con responsabilidad nuestras
+                    actividades y objetivos institucionales.
+                </p>
+            </article>
+
+            <article class="value">
+                <span class="value-number">06</span>
+                <h3>Integridad</h3>
+                <p>
+                    Actuamos con honestidad, transparencia
+                    y coherencia.
+                </p>
+            </article>
+
+            <article class="value">
+                <span class="value-number">07</span>
+                <h3>Respeto e inclusión</h3>
+                <p>
+                    Promovemos un entorno digno, respetuoso
+                    y libre de discriminación.
+                </p>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROYECTOS -->
+
+<section class="section" id="proyectos">
+
+    <div class="wrap">
+
+        <p class="kicker">
+            Iniciativas académicas
+        </p>
+
+        <h2>Nuestros proyectos</h2>
+
+        <p class="lead">
+            Desarrollamos actividades que fomentan
+            el aprendizaje, la divulgación científica
+            y la participación estudiantil.
+        </p>
+
+        <div id="featured-projects"></div>
+
+        <div class="two-grid"
+             id="other-projects"></div>
+
+    </div>
+
+</section>
+
+<!-- CONTENIDO DIGITAL -->
+
+<section class="section soft" id="contenido">
+
+    <div class="wrap">
+
+        <p class="kicker">
+            Divulgación y aprendizaje
+        </p>
+
+        <h2>Aprende con Quantum Core</h2>
+
+        <p class="lead">
+            Encuentra contenido educativo, explicaciones,
+            problemas de química y novedades de nuestra
+            comunidad a través de las plataformas oficiales.
+        </p>
+
+        <!-- YOUTUBE -->
+
+        <div class="social-heading">
+
+            <div class="social-name">
+
+                <span class="social-icon youtube-icon">
+                    <svg viewBox="0 0 24 24"
+                         fill="currentColor"
+                         aria-hidden="true">
+                        <path d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.8 4.7 12 4.7 12 4.7s-5.8 0-7.6.5a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.8.5 7.6.5 7.6.5s5.8 0 7.6-.5a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8zM10 15.3V8.7l5.7 3.3z"/>
+                    </svg>
+                </span>
+
+                <div>
+                    <h3>Canal de YouTube</h3>
+                    <p>Videos educativos y formación académica.</p>
+                </div>
+
+            </div>
+
+            <a class="btn btn-outline"
+               href="https://www.youtube.com/channel/UCrTZycLzpES6k3M2YcFCOWw"
+               target="_blank" rel="noopener">
+                Visitar canal
+            </a>
+
+        </div>
+
+        <div id="videos" class="three-grid"></div>
+
+        <hr class="social-divider">
+
+        <!-- INSTAGRAM -->
+
+        <div class="social-heading">
+
+            <div class="social-name">
+
+                <span class="social-icon instagram-icon">
+
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="2"
+                         aria-hidden="true">
+
+                        <rect x="3" y="3"
+                              width="18" height="18"
+                              rx="5"/>
+
+                        <circle cx="12" cy="12" r="4"/>
+                        <circle cx="17.5" cy="6.5" r=".8"
+                                fill="currentColor"
+                                stroke="none"/>
+
+                    </svg>
+
+                </span>
+
+                <div>
+                    <h3>Publicaciones de Instagram</h3>
+                    <p>@quantumcore_2025</p>
+                </div>
+
+            </div>
+
+            <a class="btn btn-outline"
+               href="https://www.instagram.com/quantumcore_2025/"
+               target="_blank" rel="noopener">
+                Ver Instagram
+            </a>
+
+        </div>
+
+        <div id="publicaciones"
+             class="instagram-grid"></div>
+
+    </div>
+
+</section>
+
+<!-- EQUIPO -->
+
+<section class="section" id="equipo">
+
+    <div class="wrap">
+
+        <p class="kicker">
+            Nuestra comunidad
+        </p>
+
+        <h2>Equipo Quantum Core</h2>
+
+        <div class="line"></div>
+
+        <p class="lead">
+            Somos un equipo unido por el interés
+            en la química, la educación y la
+            divulgación científica. Trabajamos
+            de manera colaborativa para construir
+            oportunidades de aprendizaje.
+        </p>
+
+        <div class="team-grid"
+             id="team-grid"></div>
+
+    </div>
+
+</section>
+
+<!-- CONTACTO -->
+
+<section class="section contact" id="contacto">
+
+    <div class="wrap contact-grid">
+
+        <div>
+
+            <p class="kicker">
+                Conecta con nosotros
+            </p>
+
+            <h2>Formemos una comunidad científica</h2>
+
+            <p>
+                Si te interesa conocer nuestras
+                iniciativas, colaborar en proyectos
+                educativos o establecer vínculos
+                con Quantum Core, puedes comunicarte
+                con nosotros mediante nuestros
+                canales oficiales.
+            </p>
+
+            <a class="btn btn-light"
+               href="mailto:quantumcore2025@gmail.com">
+                Escríbenos
+            </a>
+
+        </div>
+
+        <div class="contact-box">
+
+            <h3>Canales oficiales</h3>
+
+            <a href="https://www.instagram.com/quantumcore_2025/"
+               target="_blank" rel="noopener">
+                Instagram: @quantumcore_2025
+            </a>
+
+            <a href="https://www.youtube.com/channel/UCrTZycLzpES6k3M2YcFCOWw"
+               target="_blank" rel="noopener">
+                YouTube: Quantum Core
+            </a>
+
+            <a id="linkedin-link"
+               target="_blank"
+               rel="noopener"
+               hidden>
+                LinkedIn: Quantum Core
+            </a>
+
+            <a href="mailto:quantumcore2025@gmail.com">
+                quantumcore2025@gmail.com
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+
+    <div class="wrap">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+
+                <img src="Quantum-Core-Cup/quantum-core.png"
+                     alt="Quantum Core"
+                     width="95" height="95">
+
+                <div>
+                    <h3>Quantum Core</h3>
+
+                    <p>
+                        Organización de divulgación
+                        científica y educativa.
+                        Desde 2025.
+                    </p>
+                </div>
+
+            </div>
+
+            <div>
+
+                <h3>Explora</h3>
+
+                <a href="#nosotros">Quiénes somos</a>
+                <a href="#valores">Nuestros valores</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#contenido">Contenido educativo</a>
+                <a href="#equipo">Nuestro equipo</a>
+
+            </div>
+
+            <div>
+
+                <h3>Canales oficiales</h3>
+
+                <a href="https://www.instagram.com/quantumcore_2025/"
+                   target="_blank" rel="noopener">
+                    Instagram
+                </a>
+
+                <a href="https://www.youtube.com/channel/UCrTZycLzpES6k3M2YcFCOWw"
+                   target="_blank" rel="noopener">
+                    YouTube
+                </a>
+
+                <a href="Quantum-Core-Cup/">
+                    Quantum Core Cup
+                </a>
+
+                <a href="mailto:quantumcore2025@gmail.com">
+                    Correo electrónico
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2025–<span id="current-year">2026</span>
+            Quantum Core. Ciencia y educación.
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- ARCHIVOS DE CONFIGURACIÓN -->
+
+<script src="equipo.js"></script>
+<script src="novedades.js"></script>
+
+<script>
+
+/* FUNCIONES GENERALES */
+
+function crearElemento(etiqueta, clase, texto) {
+
+    const elemento = document.createElement(etiqueta);
+
+    if (clase) {
+        elemento.className = clase;
+    }
+
+    if (texto) {
+        elemento.textContent = texto;
+    }
+
+    return elemento;
+
+}
+
+function crearEnlace(url, texto, clase) {
+
+    const enlace = crearElemento("a", clase, texto);
+
+    enlace.href = url;
+    enlace.target = "_blank";
+    enlace.rel = "noopener";
+
+    return enlace;
+
+}
+
+/* MENÚ RESPONSIVE */
+
+const menu = document.getElementById("menu");
+const nav = document.getElementById("nav");
+
+function cerrarMenu() {
+
+    nav.classList.remove("open");
+
+    menu.setAttribute("aria-expanded", "false");
+
+    menu.textContent = "Menú";
+
+}
+
+menu.addEventListener("click", () => {
+
+    const abierto = nav.classList.toggle("open");
+
+    menu.setAttribute(
+        "aria-expanded",
+        String(abierto)
+    );
+
+    menu.textContent = abierto ? "Cerrar" : "Menú";
+
+});
+
+nav.querySelectorAll("a").forEach(enlace => {
+
+    enlace.addEventListener("click", cerrarMenu);
+
+});
+
+document.addEventListener("keydown", evento => {
+
+    if (evento.key === "Escape") {
+        cerrarMenu();
+    }
+
+});
+
+/* EQUIPO INSTITUCIONAL */
+
+const teamGrid = document.getElementById("team-grid");
+
+if (typeof EQUIPO !== "undefined") {
+
+    EQUIPO.forEach(nombre => {
+
+        const tarjeta = crearElemento(
+            "article",
+            "member"
+        );
+
+        const partes = nombre.trim().split(/\s+/);
+
+        const iniciales =
+            partes[0][0] +
+            (partes[1] ? partes[1][0] : "");
+
+        const avatar = crearElemento(
+            "div",
+            "member-avatar",
+            iniciales.toUpperCase()
+        );
+
+        avatar.setAttribute("aria-hidden", "true");
+
+        const titulo = crearElemento(
+            "h3",
+            "",
+            nombre
+        );
+
+        tarjeta.append(avatar, titulo);
+
+        teamGrid.appendChild(tarjeta);
+
+    });
+
+}
+
+/* PROYECTOS */
+
+if (typeof PROYECTOS !== "undefined") {
+
+    const destacados =
+        document.getElementById("featured-projects");
+
+    const otros =
+        document.getElementById("other-projects");
+
+    PROYECTOS.forEach(proyecto => {
+
+        if (proyecto.destacado) {
+
+            const tarjeta = crearElemento(
+                "article",
+                "featured-project"
+            );
+
+            const contenido = crearElemento("div");
+
+            contenido.append(
+
+                crearElemento(
+                    "span",
+                    "card-label",
+                    proyecto.tipo.toUpperCase()
+                ),
+
+                crearElemento(
+                    "h3",
+                    "",
+                    proyecto.nombre
+                ),
+
+                crearElemento(
+                    "p",
+                    "",
+                    proyecto.descripcion
+                ),
+
+                crearEnlace(
+                    proyecto.enlace,
+                    "Visitar página oficial",
+                    "btn qcc-btn"
+                )
+
+            );
+
+            tarjeta.appendChild(contenido);
+
+            if (proyecto.imagen) {
+
+                const imagen =
+                    document.createElement("img");
+
+                imagen.src = proyecto.imagen;
+                imagen.alt = proyecto.nombre;
+                imagen.width = 250;
+                imagen.height = 250;
+                imagen.loading = "lazy";
+
+                tarjeta.appendChild(imagen);
+
+            }
+
+            destacados.appendChild(tarjeta);
+
+        } else {
+
+            const tarjeta = crearElemento(
+                "article",
+                "card project-card"
+            );
+
+            tarjeta.append(
+
+                crearElemento(
+                    "span",
+                    "card-label",
+                    proyecto.tipo.toUpperCase()
+                ),
+
+                crearElemento(
+                    "h3",
+                    "",
+                    proyecto.nombre
+                ),
+
+                crearElemento(
+                    "p",
+                    "",
+                    proyecto.descripcion
+                ),
+
+                crearEnlace(
+                    proyecto.enlace,
+                    "Explorar contenido →"
+                )
+
+            );
+
+            otros.appendChild(tarjeta);
+
+        }
+
+    });
+
+}
+
+/* TARJETAS DE CANALES */
+
+function mostrarCanal(
+    contenedor,
+    titulo,
+    descripcion,
+    enlace,
+    boton
+) {
+
+    contenedor.style.gridTemplateColumns = "1fr";
+
+    const tarjeta = crearElemento(
+        "article",
+        "channel-card"
+    );
+
+    tarjeta.append(
+
+        crearElemento("h3", "", titulo),
+
+        crearElemento("p", "", descripcion),
+
+        crearEnlace(
+            enlace,
+            boton,
+            "btn btn-primary"
+        )
+
+    );
+
+    contenedor.appendChild(tarjeta);
+
+}
+
+/* YOUTUBE */
+
+const videosGrid =
+    document.getElementById("videos");
+
+const canalYoutube =
+    "https://www.youtube.com/channel/UCrTZycLzpES6k3M2YcFCOWw";
+
+const listaVideos =
+    typeof VIDEOS !== "undefined"
+    ? VIDEOS.filter(video =>
+        /^[A-Za-z0-9_-]{11}$/.test(video.id)
+      )
+    : [];
+
+if (listaVideos.length === 0) {
+
+    mostrarCanal(
+
+        videosGrid,
+
+        "Química en nuestro canal",
+
+        "Explora nuestros videos educativos y contenido académico en el canal oficial de Quantum Core.",
+
+        canalYoutube,
+
+        "Ir a YouTube"
+
+    );
+
+} else {
+
+    listaVideos.forEach(video => {
+
+        const tarjeta = crearElemento(
+            "article",
+            "video-card"
+        );
+
+        const iframe =
+            document.createElement("iframe");
+
+        iframe.src =
+            "https://www.youtube-nocookie.com/embed/" +
+            video.id;
+
+        iframe.title = video.titulo;
+        iframe.loading = "lazy";
+        iframe.allowFullscreen = true;
+
+        iframe.allow =
+            "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+
+        const info = crearElemento(
+            "div",
+            "video-info"
+        );
+
+        info.append(
+
+            crearElemento(
+                "h3",
+                "",
+                video.titulo
+            ),
+
+            crearElemento(
+                "p",
+                "",
+                video.descripcion
+            ),
+
+            crearEnlace(
+                "https://www.youtube.com/watch?v=" +
+                video.id,
+                "Ver en YouTube →"
+            )
+
+        );
+
+        tarjeta.append(iframe, info);
+
+        videosGrid.appendChild(tarjeta);
+
+    });
+
+}
+
+/* INSTAGRAM */
+
+const publicacionesGrid =
+    document.getElementById("publicaciones");
+
+const perfilInstagram =
+    "https://www.instagram.com/quantumcore_2025/";
+
+const listaPublicaciones =
+    typeof PUBLICACIONES !== "undefined"
+    ? PUBLICACIONES.filter(post =>
+        /^https:\/\/www\.instagram\.com\/(p|reel)\/[A-Za-z0-9_-]+\/?$/.test(post.url)
+      )
+    : [];
+
+if (listaPublicaciones.length === 0) {
+
+    mostrarCanal(
+
+        publicacionesGrid,
+
+        "Nuestra comunidad en Instagram",
+
+        "Descubre nuestras publicaciones de divulgación científica, curiosidades químicas, desafíos académicos y comunicados oficiales.",
+
+        perfilInstagram,
+
+        "Explorar publicaciones"
+
+    );
+
+} else {
+
+    listaPublicaciones
+
+        .slice()
+
+        .sort((a,b) =>
+            (b.fecha || "").localeCompare(a.fecha || "")
+        )
+
+        .forEach(post => {
+
+            const tarjeta = crearElemento(
+                "article",
+                "instagram-card"
+            );
+
+            const bloque =
+                document.createElement("blockquote");
+
+            bloque.className = "instagram-media";
+
+            bloque.setAttribute(
+                "data-instgrm-permalink",
+                post.url
+            );
+
+            bloque.setAttribute(
+                "data-instgrm-version",
+                "14"
+            );
+
+            bloque.appendChild(
+
+                crearEnlace(
+                    post.url,
+                    "Ver publicación en Instagram"
+                )
+
+            );
+
+            tarjeta.append(
+
+                bloque,
+
+                crearElemento(
+                    "h3",
+                    "",
+                    post.titulo
+                ),
+
+                crearEnlace(
+                    post.url,
+                    "Abrir en Instagram →"
+                )
+
+            );
+
+            publicacionesGrid.appendChild(tarjeta);
+
+        });
+
+    const script =
+        document.createElement("script");
+
+    script.src =
+        "https://www.instagram.com/embed.js";
+
+    script.async = true;
+
+    script.onload = () => {
+
+        if (window.instgrm?.Embeds) {
+
+            window.instgrm.Embeds.process();
+
+        }
+
+    };
+
+    document.body.appendChild(script);
+
+}
+
+/* LINKEDIN */
+
+if (
+    typeof REDES !== "undefined" &&
+    REDES.linkedin
+) {
+
+    const linkedin =
+        document.getElementById("linkedin-link");
+
+    linkedin.href = REDES.linkedin;
+    linkedin.hidden = false;
+
+}
+
+/* AÑO ACTUAL */
+
+document.getElementById(
+    "current-year"
+).textContent = new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
