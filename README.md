@@ -1,25 +1,34 @@
 
 # Quantum Core
 
-Sitio web institucional de Quantum Core (QC).
+La química, al alcance de todos.
 
-Organización de divulgación científica y educativa fundada en 2025, dedicada a promover el aprendizaje de la química y la participación científica.
+Sitio web institucional de Quantum Core (QC), organización de divulgación científica y educativa fundada en 2025.
 
 ## Identidad institucional
 
 Quantum Core busca ampliar el acceso al conocimiento químico en español mediante la creación de contenido educativo, iniciativas académicas y actividades de divulgación científica.
 
-## Proyectos
+Promovemos la curiosidad, el pensamiento crítico, el rigor académico y la construcción de una comunidad científica colaborativa.
 
-- Quantum Core Cup (QCC)
-- Actividades de divulgación científica
-- Formación académica en química
+## Proyecto institucional
 
-## Plataformas educativas
+### Quantum Core Cup (QCC 2027)
+
+Primera edición de nuestra olimpiada de química, gratuita, virtual y en español, orientada a fomentar el razonamiento químico y la participación científica estudiantil.
+
+## Plataformas digitales
 
 ### YouTube
 
-Clases de química en español.
+Clases y recursos educativos en español.
+
+Áreas académicas:
+
+- Química Orgánica
+- Química Inorgánica
+- Química Analítica
+- Fisicoquímica
 
 ### Instagram
 
@@ -28,20 +37,32 @@ Clases de química en español.
 - Novedades de YouTube
 - Quantum Core Cup
 
+### LinkedIn
+
+Comunicación institucional, novedades académicas, difusión de proyectos y vinculación con la comunidad científica y educativa.
+
 ## Sitios oficiales
 
-- Quantum Core: https://quantumcore-2025.github.io/
-- Quantum Core Cup: https://quantumcore-2025.github.io/Quantum-Core-Cup/
+- [Quantum Core](https://quantumcore-2025.github.io/)
+- [Quantum Core Cup](https://quantumcore-2025.github.io/Quantum-Core-Cup/)
 
-## Archivos
+## Estructura del repositorio
 
-- index.html: contenido y diseño institucional.
-- equipo.js: integrantes de Quantum Core.
-- novedades.js: proyectos y contenido digital.
-- estilos.css: información sobre los estilos.
+| Archivo | Función |
+|---|---|
+| index.html | Contenido, diseño y funcionalidades del sitio institucional. |
+| equipo.js | Registro de integrantes de Quantum Core. |
+| novedades.js | Configuración de proyectos, canales oficiales y contenido digital. |
+| estilos.css | Información sobre los estilos del sitio web. |
 
-## Contacto
+## Contacto y canales oficiales
 
-- Instagram: @quantumcore_2025
-- YouTube: Quantum Core
+- [Instagram](https://www.instagram.com/quantumcore_2025/)
+- [YouTube](https://www.youtube.com/channel/UCrTZycLzpES6k3M2YcFCOWw)
+- [LinkedIn](https://www.linkedin.com/company/quantum-core-peru/)
 - Correo: quantumcore2025@gmail.com
+- Ubicación: Lima, Perú
+
+---
+
+© 2025–2026 Quantum Core. Ciencia y educación.
