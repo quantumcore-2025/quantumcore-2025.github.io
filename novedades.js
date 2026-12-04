@@ -1,8 +1,18 @@
 
+/* =====================================
+   QUANTUM CORE
+   PROYECTOS Y CONTENIDO DIGITAL
+===================================== */
+
+// CANALES OFICIALES
+
 const REDES = {
     instagram: "https://www.instagram.com/quantumcore_2025/",
     youtube: "https://www.youtube.com/channel/UCrTZycLzpES6k3M2YcFCOWw",
+    linkedin: "https://www.linkedin.com/company/quantum-core-peru/",
     correo: "quantumcore2025@gmail.com",
+    ubicacion: "Lima, Perú",
+    web: "https://quantumcore-2025.github.io/",
     qcc: "https://quantumcore-2025.github.io/Quantum-Core-Cup/"
 };
 
@@ -53,8 +63,10 @@ const AREAS_YOUTUBE = [
     "Fisicoquímica"
 ];
 
-// FUTUROS CONTENIDOS DESTACADOS
+// FUTUROS VIDEOS DESTACADOS
 
 const VIDEOS = [];
+
+// FUTURAS PUBLICACIONES DESTACADAS
 
 const PUBLICACIONES = [];
