@@ -7,7 +7,7 @@ const EQUIPO = [
     "Alfred Marín Bazán",
     "Ángel Arrieta Huaringa",
     "Angeles Ramirez Cabrera",
-    "Carlos Condori Guillen",
+    "Carlos Guillen Condori",
     "Fabio Suazo Quispe",
     "Isabela Rodriguez Barco",
     "Matias Ramos Rebatta",
