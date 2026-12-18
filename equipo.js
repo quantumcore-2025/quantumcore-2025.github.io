@@ -5,7 +5,7 @@
 const EQUIPO = [
     {
         nombre: "Aldo Vega Chancas",
-        foto: "img/equipo/aldo-vega.jpg",
+        foto: "aldo-vega.jpg",
         fundador: true,
         cargos: [
             "Coordinador de Especialidad — Química Orgánica"
@@ -13,7 +13,7 @@ const EQUIPO = [
     },
     {
         nombre: "Alfred Marín Bazán",
-        foto: "img/equipo/alfred-marin.jpg",
+        foto: "alfred-marin.jpg",
         fundador: false,
         cargos: [
             "Miembro — Química Inorgánica",
@@ -22,7 +22,7 @@ const EQUIPO = [
     },
     {
         nombre: "Ángel Arrieta Huaringa",
-        foto: "img/equipo/angel-arrieta.jpg",
+        foto: "angel-arrieta.jpg",
         fundador: true,
         cargos: [
             "Director general",
@@ -34,7 +34,7 @@ const EQUIPO = [
     },
     {
         nombre: "Angeles Ramirez Cabrera",
-        foto: "img/equipo/angeles-ramirez.jpg",
+        foto: "angeles-ramirez.jpg",
         fundador: false,
         cargos: [
             "Miembro — Química Analítica",
@@ -45,7 +45,7 @@ const EQUIPO = [
     },
     {
         nombre: "Carlos Guillen Condori",
-        foto: "img/equipo/carlos-guillen.jpg",
+        foto: "carlos-guillen.jpg",
         fundador: false,
         cargos: [
             "Miembro — Fisicoquímica",
@@ -55,7 +55,7 @@ const EQUIPO = [
     },
     {
         nombre: "Fabio Suazo Quispe",
-        foto: "img/equipo/fabio-suazo.jpg",
+        foto: "fabio-suazo.jpg",
         fundador: true,
         cargos: [
             "Coordinador de Especialidad — Química Analítica",
@@ -64,7 +64,7 @@ const EQUIPO = [
     },
     {
         nombre: "Isabela Rodriguez Barco",
-        foto: "img/equipo/isabela-rodriguez.jpg",
+        foto: "isabela-rodriguez.jpg",
         fundador: false,
         cargos: [
             "Directora — Área de Marketing",
@@ -73,7 +73,7 @@ const EQUIPO = [
     },
     {
         nombre: "Matias Ramos Rebatta",
-        foto: "img/equipo/matias-ramos.jpg",
+        foto: "matias-ramos.jpg",
         fundador: false,
         cargos: [
             "Miembro — Química Orgánica",
@@ -83,7 +83,7 @@ const EQUIPO = [
     },
     {
         nombre: "Samuel Vertiz Herrera",
-        foto: "img/equipo/samuel-vertiz.jpg",
+        foto: "samuel-vertiz.jpg",
         fundador: true,
         cargos: [
             "Coordinador de Especialidad — Fisicoquímica"
