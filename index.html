@@ -694,40 +694,182 @@ nav a:not(.btn):hover { color: var(--blue); }
 
 /* EQUIPO */
 
+.team-subtitle {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.45rem;
+    margin: 48px 0 18px;
+    color: var(--navy);
+}
+
+.team-area-grid {
+    display: grid;
+    grid-template-columns: repeat(4,minmax(0,1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.team-area-card,
+.youtube-team-card {
+    padding: 24px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.team-area-card {
+    border-top: 4px solid var(--cyan);
+}
+
+.team-area-card h4,
+.youtube-team-card h4 {
+    color: var(--navy);
+    font-family: "Montserrat", sans-serif;
+    font-size: 1rem;
+    margin-bottom: 12px;
+}
+
+.team-area-card p {
+    color: var(--muted);
+    font-size: .9rem;
+}
+
+.team-area-card strong,
+.youtube-team-card strong {
+    color: var(--blue);
+    font-size: .86rem;
+}
+
+.team-area-card ul,
+.youtube-team-card ul {
+    padding-left: 19px;
+    margin-bottom: 0;
+    font-size: .86rem;
+}
+
+.youtube-team-grid {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.youtube-team-card {
+    border-left: 4px solid var(--blue);
+}
+
+.youtube-team-card p {
+    margin: 8px 0;
+    color: var(--muted);
+    font-size: .9rem;
+}
+
 .team-grid {
     display: grid;
     grid-template-columns: repeat(3,minmax(0,1fr));
-    gap: 20px;
-    margin-top: 30px;
+    gap: 22px;
+    margin-top: 25px;
 }
 
 .member {
     padding: 28px 20px;
     border: 1px solid var(--border);
-    border-radius: 12px;
+    border-radius: 13px;
     background: white;
     box-shadow: var(--shadow);
     text-align: center;
+    transition: transform .2s, box-shadow .2s;
 }
 
-.member-avatar {
-    width: 78px;
-    height: 78px;
-    display: grid;
-    place-items: center;
+.member:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(6,36,66,.12);
+}
+
+.member-photo {
+    width: 150px;
+    height: 150px;
     margin: 0 auto 18px;
     border-radius: 50%;
-    background: var(--pale);
-    color: var(--blue);
-    font-family: "Montserrat", sans-serif;
-    font-size: 1.4rem;
-    font-weight: 700;
+    object-fit: cover;
+    object-position: center;
+    border: 4px solid var(--pale);
+    background: var(--light);
 }
 
 .member h3 {
+    font-family: "Montserrat", sans-serif;
     font-size: 1rem;
-    margin: 0;
+    margin: 0 0 12px;
     overflow-wrap: anywhere;
+}
+
+.member-founder {
+    display: inline-block;
+    padding: 5px 12px;
+    margin-bottom: 12px;
+    border-radius: 20px;
+    background: #FFF1E6;
+    color: #A94B0C;
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .5px;
+}
+
+.member-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 7px;
+    margin-top: 12px;
+}
+
+.member-tag {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 6px;
+    background: var(--pale);
+    color: var(--blue);
+    font-size: .72rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+@media (max-width: 1050px) {
+    .team-area-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+}
+
+@media (max-width: 760px) {
+    .team-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        gap: 12px;
+    }
+
+    .youtube-team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .member {
+        padding: 22px 12px;
+    }
+
+    .member-photo {
+        width: 115px;
+        height: 115px;
+    }
+
+    .member h3 {
+        font-size: .88rem;
+    }
+}
+
+@media (max-width: 380px) {
+    .team-grid,
+    .team-area-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 /* CONTACTO Y CANALES OFICIALES */
@@ -1479,8 +1621,8 @@ footer .social-links a:focus-visible {
     </div>
 </section>
 
-<!-- EQUIPO -->
 
+<!-- EQUIPO -->
 <section class="section" id="equipo">
     <div class="wrap">
 
@@ -1498,6 +1640,13 @@ footer .social-links a:focus-visible {
             comunidad científica.
         </p>
 
+        <!-- Áreas operativas -->
+        <div id="team-areas"></div>
+
+        <!-- Equipos de YouTube -->
+        <div id="youtube-teams"></div>
+
+        <!-- Perfiles individuales -->
         <div class="team-grid" id="team-grid"></div>
 
     </div>
@@ -1830,32 +1979,139 @@ const equipoGrid = document.getElementById("team-grid");
 if (typeof EQUIPO !== "undefined") {
 
     EQUIPO.slice()
-        .sort((a,b) => a.localeCompare(b,"es"))
-        .forEach(nombre => {
+        .sort((a, b) => a.nombre.localeCompare(b.nombre, "es"))
+        .forEach(persona => {
 
-            const tarjeta = crearElemento("article","member");
+            const tarjeta = crearElemento("article", "member");
 
-            const partes = nombre.trim().split(/\s+/);
+            const imagen = document.createElement("img");
+            imagen.className = "member-photo";
+            imagen.src = persona.foto;
+            imagen.alt = "Fotografía de " + persona.nombre;
+            imagen.width = 150;
+            imagen.height = 150;
+            imagen.loading = "lazy";
 
-            const iniciales =
-                partes[0][0] +
-                (partes[1] ? partes[1][0] : "");
+            // Si todavía no se ha agregado la fotografía,
+            // se muestra un avatar con las iniciales.
+            imagen.onerror = () => {
+                const avatar = crearElemento(
+                    "div",
+                    "member-avatar",
+                    persona.nombre
+                        .split(/\s+/)
+                        .slice(0, 2)
+                        .map(parte => parte[0])
+                        .join("")
+                        .toUpperCase()
+                );
 
-            const avatar = crearElemento(
-                "div",
-                "member-avatar",
-                iniciales.toUpperCase()
-            );
+                avatar.setAttribute("aria-hidden", "true");
+                imagen.replaceWith(avatar);
+            };
 
-            avatar.setAttribute("aria-hidden","true");
+            const titulo = crearElemento("h3", "", persona.nombre);
 
-            const titulo = crearElemento("h3","",nombre);
+            tarjeta.appendChild(imagen);
 
-            tarjeta.append(avatar,titulo);
+            if (persona.fundador) {
+                tarjeta.appendChild(
+                    crearElemento("span", "member-founder", "FUNDADOR/A")
+                );
+            }
+
+            tarjeta.appendChild(titulo);
+
+            const etiquetas = crearElemento("div", "member-tags");
+
+            persona.cargos.forEach(cargo => {
+                etiquetas.appendChild(
+                    crearElemento("span", "member-tag", cargo)
+                );
+            });
+
+            tarjeta.appendChild(etiquetas);
             equipoGrid.appendChild(tarjeta);
-
         });
 }
+
+/* ÁREAS OPERATIVAS */
+
+const teamAreas = document.getElementById("team-areas");
+
+if (typeof AREAS_EQUIPO !== "undefined") {
+
+    AREAS_EQUIPO.forEach(area => {
+
+        const tarjeta = crearElemento("article", "team-area-card");
+
+        tarjeta.appendChild(
+            crearElemento("h4", "", area.nombre)
+        );
+
+        tarjeta.appendChild(
+            crearElemento("p", "", area.descripcion)
+        );
+
+        tarjeta.appendChild(
+            crearElemento("strong", "", "Dirección: " + area.director)
+        );
+
+        tarjeta.appendChild(
+            crearElemento("p", "", "Integrantes:")
+        );
+
+        const lista = document.createElement("ul");
+
+        area.integrantes.forEach(nombre => {
+            lista.appendChild(crearElemento("li", "", nombre));
+        });
+
+        tarjeta.appendChild(lista);
+        teamAreas.appendChild(tarjeta);
+    });
+}
+
+/* EQUIPOS DE PRODUCCIÓN DE YOUTUBE */
+
+const youtubeTeams = document.getElementById("youtube-teams");
+
+if (typeof EQUIPOS_YOUTUBE !== "undefined") {
+
+    EQUIPOS_YOUTUBE.forEach(especialidad => {
+
+        const tarjeta = crearElemento("article", "youtube-team-card");
+
+        tarjeta.appendChild(
+            crearElemento("h4", "", especialidad.nombre)
+        );
+
+        tarjeta.appendChild(
+            crearElemento(
+                "strong",
+                "",
+                "Coordinador/a de Especialidad"
+            )
+        );
+
+        tarjeta.appendChild(
+            crearElemento("p", "", especialidad.coordinador)
+        );
+
+        tarjeta.appendChild(
+            crearElemento("strong", "", "Miembro")
+        );
+
+        especialidad.integrantes.forEach(nombre => {
+            tarjeta.appendChild(
+                crearElemento("p", "", nombre)
+            );
+        });
+
+        youtubeTeams.appendChild(tarjeta);
+    });
+}
+
 
 /* PROYECTOS */
 
