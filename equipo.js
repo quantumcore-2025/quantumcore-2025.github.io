@@ -5,7 +5,7 @@
 const EQUIPO = [
     {
         nombre: "Aldo Vega Chancas",
-        foto: "aldo-vega.jpg",
+        foto: "img/equipo/aldo-vega.jpg",
         fundador: true,
         cargos: [
             "Coordinador de Especialidad — Química Orgánica"
@@ -13,16 +13,16 @@ const EQUIPO = [
     },
     {
         nombre: "Alfred Marín Bazán",
-        foto: "alfred-marin.jpg",
+        foto: "img/equipo/alfred-marin.jpg",
         fundador: false,
         cargos: [
             "Miembro — Química Inorgánica",
-            "Área Académica"
+            "Miembro — Área Académica"
         ]
     },
     {
         nombre: "Ángel Arrieta Huaringa",
-        foto: "angel-arrieta.jpg",
+        foto: "img/equipo/angel-arrieta.jpg",
         fundador: true,
         cargos: [
             "Director general",
@@ -34,7 +34,7 @@ const EQUIPO = [
     },
     {
         nombre: "Angeles Ramirez Cabrera",
-        foto: "angeles-ramirez.jpg",
+        foto: "img/equipo/angeles-ramirez.jpg",
         fundador: false,
         cargos: [
             "Miembro — Química Analítica",
@@ -45,7 +45,7 @@ const EQUIPO = [
     },
     {
         nombre: "Carlos Guillen Condori",
-        foto: "carlos-guillen.jpg",
+        foto: "img/equipo/carlos-guillen.jpg",
         fundador: false,
         cargos: [
             "Miembro — Fisicoquímica",
@@ -55,7 +55,7 @@ const EQUIPO = [
     },
     {
         nombre: "Fabio Suazo Quispe",
-        foto: "fabio-suazo.jpg",
+        foto: "img/equipo/fabio-suazo.jpg",
         fundador: true,
         cargos: [
             "Coordinador de Especialidad — Química Analítica",
@@ -64,7 +64,7 @@ const EQUIPO = [
     },
     {
         nombre: "Isabela Rodriguez Barco",
-        foto: "isabela-rodriguez.jpg",
+        foto: "img/equipo/isabela-rodriguez.jpg",
         fundador: false,
         cargos: [
             "Directora — Área de Marketing",
@@ -73,7 +73,7 @@ const EQUIPO = [
     },
     {
         nombre: "Matias Ramos Rebatta",
-        foto: "matias-ramos.jpg",
+        foto: "img/equipo/matias-ramos.jpg",
         fundador: false,
         cargos: [
             "Miembro — Química Orgánica",
@@ -83,7 +83,7 @@ const EQUIPO = [
     },
     {
         nombre: "Samuel Vertiz Herrera",
-        foto: "samuel-vertiz.jpg",
+        foto: "img/equipo/samuel-vertiz.jpg",
         fundador: true,
         cargos: [
             "Coordinador de Especialidad — Fisicoquímica"
@@ -98,6 +98,7 @@ const AREAS_EQUIPO = [
         nombre: "Área Académica",
         descripcion: "Desarrollo de publicaciones y materiales de contenido para la formación y el entrenamiento en química.",
         director: "Fabio Suazo Quispe",
+        cargoDirector: "Director",
         integrantes: [
             "Carlos Guillen Condori",
             "Alfred Marín Bazán"
@@ -107,6 +108,7 @@ const AREAS_EQUIPO = [
         nombre: "Área de Divulgación",
         descripcion: "Creación y difusión de contenido sobre curiosidades, fenómenos y aplicaciones de la química.",
         director: "Ángel Arrieta Huaringa",
+        cargoDirector: "Director",
         integrantes: [
             "Matias Ramos Rebatta",
             "Carlos Guillen Condori",
@@ -117,6 +119,7 @@ const AREAS_EQUIPO = [
         nombre: "Área de Marketing",
         descripcion: "Diseño gráfico, publicidad y comunicación institucional de Quantum Core.",
         director: "Isabela Rodriguez Barco",
+        cargoDirector: "Directora",
         integrantes: [
             "Angeles Ramirez Cabrera",
             "Ángel Arrieta Huaringa"
@@ -126,6 +129,7 @@ const AREAS_EQUIPO = [
         nombre: "Área de Tecnología",
         descripcion: "Desarrollo web, gestión de plataformas digitales y mantenimiento tecnológico.",
         director: "Angeles Ramirez Cabrera",
+        cargoDirector: "Directora",
         integrantes: [
             "Ángel Arrieta Huaringa",
             "Matias Ramos Rebatta",
