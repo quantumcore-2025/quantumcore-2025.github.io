@@ -1,1 +1,506 @@
 
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#030D23">
+
+    <meta name="description"
+          content="Conoce al equipo de Quantum Core, nuestros fundadores, áreas institucionales y especialidades académicas.">
+
+    <title>Equipo | Quantum Core</title>
+
+    <link rel="icon"
+          href="Quantum-Core-Cup/quantum-core.png">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="estilos.css?v=20">
+
+    <script defer src="equipo.js?v=20"></script>
+    <script defer src="novedades.js?v=20"></script>
+    <script defer src="script.js?v=20"></script>
+    <script defer src="animaciones.js?v=20"></script>
+
+</head>
+
+<body>
+
+<a class="skip" href="#inicio">
+    Saltar al contenido
+</a>
+
+<!-- ENCABEZADO -->
+
+<header>
+
+    <div class="wrap">
+
+        <a class="brand" href="index.html">
+
+            <img src="Quantum-Core-Cup/quantum-core.png"
+                 alt="Quantum Core">
+
+            Quantum <em>Core</em>
+
+        </a>
+
+        <nav id="nav" aria-label="Navegación principal">
+
+            <a href="index.html">Inicio</a>
+
+            <a href="nosotros.html">Nosotros</a>
+
+            <a href="proyectos.html">Proyectos</a>
+
+            <a href="contenido.html">Aprende</a>
+
+            <a href="equipo.html"
+               aria-current="page">
+                Equipo
+            </a>
+
+            <a href="contacto.html">Contacto</a>
+
+        </nav>
+
+        <a class="cta" data-red="qcc">
+            QCC 2027 ↗
+        </a>
+
+        <button id="menu"
+                aria-label="Menú"
+                aria-expanded="false"
+                aria-controls="nav">
+            ☰
+        </button>
+
+    </div>
+
+</header>
+
+<main id="inicio">
+
+    <!-- ===================================
+         PRESENTACIÓN DEL EQUIPO
+    ==================================== -->
+
+    <section class="wrap">
+
+        <div style="text-align:center;">
+
+            <small>Nuestra comunidad</small>
+
+            <h1>
+
+                Equipo <em>Quantum Core</em>
+
+            </h1>
+
+            <p style="
+                margin:20px auto;
+                max-width:750px;
+            ">
+
+                Somos un equipo unido por el interés
+                en la química, la educación y la divulgación
+                científica. Trabajamos de manera colaborativa
+                para construir oportunidades de aprendizaje
+                y acercar la ciencia a nuevas generaciones.
+
+            </p>
+
+            <!-- ESTADÍSTICAS AUTOMÁTICAS -->
+
+            <p id="stats"
+               style="
+                   margin:25px auto;
+                   color:var(--cyan);
+                   font-weight:600;
+               ">
+            </p>
+
+            <a href="#estructura">
+
+                Explorar nuestra estructura en 3D ↓
+
+            </a>
+
+        </div>
+
+        <!-- ===================================
+             FILTROS
+        ==================================== -->
+
+        <div id="filters"
+             role="group"
+             aria-label="Filtrar integrantes"
+             style="
+                 justify-content:center;
+                 margin-top:45px;
+             ">
+        </div>
+
+        <!-- ===================================
+             TARJETAS DE INTEGRANTES
+
+             Generadas desde equipo.js
+        ==================================== -->
+
+        <div class="grid" id="members"></div>
+
+    </section>
+
+    <!-- ===================================
+         ESTRUCTURA ORGANIZATIVA
+    ==================================== -->
+
+    <section class="wrap" id="estructura">
+
+        <div style="text-align:center;">
+
+            <small>Organización institucional</small>
+
+            <h2>
+
+                Cómo <em>trabajamos</em>
+
+            </h2>
+
+            <p style="
+                margin:20px auto;
+                max-width:760px;
+            ">
+
+                Nuestra estructura reúne cuatro áreas
+                institucionales y cuatro especialidades
+                académicas que colaboran en el desarrollo
+                de nuestros proyectos.
+
+            </p>
+
+            <p style="
+                margin:20px auto;
+                max-width:760px;
+            ">
+
+                Explora la molécula de metano de nuestro
+                logotipo. Selecciona uno de los cuatro
+                hidrógenos para conocer al equipo
+                correspondiente.
+
+            </p>
+
+            <!-- CAMBIAR VISTA -->
+
+            <div id="modes"
+                 role="group"
+                 aria-label="Tipo de organización"
+                 style="
+                     display:flex;
+                     justify-content:center;
+                     flex-wrap:wrap;
+                     gap:12px;
+                     margin:35px 0;
+                 ">
+
+                <button type="button">
+
+                    Especialidades académicas
+
+                </button>
+
+                <button type="button">
+
+                    Áreas institucionales
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="split">
+
+            <!-- MOLÉCULA INTERACTIVA -->
+
+            <figure>
+
+                <canvas
+                    width="620"
+                    height="620"
+                    aria-label="Molécula interactiva con cuatro grupos de Quantum Core">
+
+                    Selecciona una de las cuatro opciones
+                    de la lista para conocer su equipo.
+
+                </canvas>
+
+                <figcaption>
+
+                    <button
+                        type="button"
+                        data-turn="-1"
+                        aria-label="Girar a la izquierda">
+
+                        ↶
+
+                    </button>
+
+                    CH₄ · ARRASTRA PARA GIRAR
+
+                    <button
+                        type="button"
+                        data-turn="1"
+                        aria-label="Girar a la derecha">
+
+                        ↷
+
+                    </button>
+
+                </figcaption>
+
+            </figure>
+
+            <!-- INFORMACIÓN DINÁMICA -->
+
+            <div>
+
+                <small>Explora nuestros equipos</small>
+
+                <div id="groups"
+                     role="group"
+                     aria-label="Seleccionar equipo">
+                </div>
+
+                <article
+                    class="card"
+                    id="detail"
+                    aria-live="polite">
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===================================
+         ÁREAS INSTITUCIONALES
+    ==================================== -->
+
+    <section class="wrap">
+
+        <small>Gestión institucional</small>
+
+        <h2>
+
+            Nuestras <em>áreas</em>
+
+        </h2>
+
+        <p>
+
+            Cuatro áreas que permiten planificar,
+            desarrollar y comunicar nuestras
+            iniciativas educativas.
+
+        </p>
+
+        <div class="two-grid">
+
+            <!-- ACADÉMICA -->
+
+            <article class="card"
+                     style="--tone:#54EDBF;">
+
+                <small>01 · Formación</small>
+
+                <h3>Área Académica</h3>
+
+                <p>
+
+                    Elaboración de materiales educativos,
+                    problemas de entrenamiento olímpico y
+                    recursos orientados al fortalecimiento
+                    de conocimientos en química.
+
+                </p>
+
+            </article>
+
+            <!-- DIVULGACIÓN -->
+
+            <article class="card"
+                     style="--tone:#C4A0FF;">
+
+                <small>02 · Ciencia</small>
+
+                <h3>Divulgación Científica</h3>
+
+                <p>
+
+                    Investigación, elaboración y difusión
+                    de contenidos sobre curiosidades,
+                    fenómenos y aplicaciones de la química.
+
+                </p>
+
+            </article>
+
+            <!-- MARKETING -->
+
+            <article class="card"
+                     style="--tone:#FF8778;">
+
+                <small>03 · Comunicación</small>
+
+                <h3>Marketing y Comunicaciones</h3>
+
+                <p>
+
+                    Desarrollo de la identidad visual,
+                    diseño gráfico, publicidad y
+                    comunicación institucional de
+                    Quantum Core.
+
+                </p>
+
+            </article>
+
+            <!-- TECNOLOGÍA -->
+
+            <article class="card"
+                     style="--tone:#65BAFF;">
+
+                <small>04 · Innovación digital</small>
+
+                <h3>Tecnología</h3>
+
+                <p>
+
+                    Desarrollo web, gestión de plataformas
+                    digitales, mantenimiento tecnológico
+                    e implementación de herramientas
+                    educativas interactivas.
+
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACTO -->
+
+    <section class="wrap">
+
+        <small>Conecta con nosotros</small>
+
+        <h2>
+
+            Compartamos el interés
+
+            <em>por la ciencia.</em>
+
+        </h2>
+
+        <p>
+
+            Si deseas colaborar con Quantum Core o
+            conocer más sobre nuestras iniciativas,
+            puedes comunicarte con nuestro equipo.
+
+        </p>
+
+        <a class="cta" href="contacto.html">
+
+            Contáctanos →
+
+        </a>
+
+    </section>
+
+    <!-- ===================================
+         VENTANA DE PERFIL INDIVIDUAL
+    ==================================== -->
+
+    <dialog
+        id="profile-dialog"
+        aria-labelledby="name">
+
+        <form method="dialog">
+
+            <button
+                type="submit"
+                aria-label="Cerrar perfil">
+
+                ×
+
+            </button>
+
+        </form>
+
+        <div id="profile"></div>
+
+    </dialog>
+
+</main>
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+
+    <div class="wrap">
+
+        <a class="brand" href="index.html">
+
+            <img src="Quantum-Core-Cup/quantum-core.png"
+                 alt="Quantum Core">
+
+            Quantum <em>Core</em>
+
+        </a>
+
+        <div class="social"></div>
+
+        <a data-red="correo"></a>
+
+        <a href="nosotros.html#valores">
+
+            Nuestros valores
+
+        </a>
+
+        <div>
+
+            © 2025–<span id="year"></span>
+            Quantum Core · Lima, Perú
+
+        </div>
+
+        <a href="#inicio">Volver arriba ↑</a>
+
+    </div>
+
+</footer>
+
+</body>
+
+</html>
