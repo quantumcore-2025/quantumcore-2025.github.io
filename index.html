@@ -692,81 +692,156 @@ nav a:not(.btn):hover { color: var(--blue); }
     max-width: 100% !important;
 }
 
+
 /* EQUIPO */
+
+#equipo .lead {
+    max-width: 800px;
+    line-height: 1.85;
+    margin-bottom: 35px;
+}
 
 .team-subtitle {
     font-family: "Montserrat", sans-serif;
     font-size: 1.45rem;
-    margin: 48px 0 18px;
     color: var(--navy);
+    margin: 52px 0 10px;
 }
+
+.team-section-description {
+    color: var(--muted);
+    max-width: 760px;
+    margin-bottom: 24px;
+    line-height: 1.7;
+}
+
+/* ÁREAS OPERATIVAS */
 
 .team-area-grid {
     display: grid;
-    grid-template-columns: repeat(4,minmax(0,1fr));
-    gap: 18px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
     margin-top: 25px;
-}
-
-.team-area-card,
-.youtube-team-card {
-    padding: 24px;
-    background: white;
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    box-shadow: var(--shadow);
 }
 
 .team-area-card {
+    padding: 28px;
+    background: white;
+    border: 1px solid var(--border);
     border-top: 4px solid var(--cyan);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    transition: transform .2s, box-shadow .2s;
 }
 
-.team-area-card h4,
-.youtube-team-card h4 {
+.team-area-card:hover,
+.youtube-team-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 35px rgba(6,36,66,.12);
+}
+
+.team-area-card h4 {
     color: var(--navy);
     font-family: "Montserrat", sans-serif;
-    font-size: 1rem;
-    margin-bottom: 12px;
+    font-size: 1.15rem;
+    margin: 0 0 14px;
 }
 
-.team-area-card p {
+.team-area-card > p:first-of-type {
     color: var(--muted);
-    font-size: .9rem;
+    font-size: .92rem;
+    line-height: 1.75;
+    min-height: 76px;
+    margin-bottom: 22px;
 }
 
-.team-area-card strong,
-.youtube-team-card strong {
+.team-area-card > strong {
+    display: block;
+    padding: 12px 14px;
+    border-radius: 8px;
+    background: var(--pale);
     color: var(--blue);
     font-size: .86rem;
+    line-height: 1.6;
 }
 
-.team-area-card ul,
-.youtube-team-card ul {
-    padding-left: 19px;
-    margin-bottom: 0;
-    font-size: .86rem;
+.team-area-card > p:last-of-type {
+    color: var(--navy);
+    font-weight: 700;
+    font-size: .85rem;
+    margin: 22px 0 10px;
 }
+
+.team-area-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.team-area-card li {
+    padding: 6px 11px;
+    border-radius: 6px;
+    background: var(--light);
+    border: 1px solid var(--border);
+    color: var(--text);
+    font-size: .8rem;
+    line-height: 1.5;
+}
+
+/* EQUIPOS DE YOUTUBE */
 
 .youtube-team-grid {
     display: grid;
-    grid-template-columns: repeat(2,minmax(0,1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 18px;
     margin-top: 25px;
 }
 
 .youtube-team-card {
+    padding: 25px;
+    border: 1px solid var(--border);
     border-left: 4px solid var(--blue);
+    border-radius: 12px;
+    background: white;
+    box-shadow: var(--shadow);
+    transition: transform .2s, box-shadow .2s;
+}
+
+.youtube-team-card h4 {
+    color: var(--navy);
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.1rem;
+    margin: 0 0 18px;
+}
+
+.youtube-team-card strong {
+    display: block;
+    color: var(--blue);
+    font-size: .76rem;
+    text-transform: uppercase;
+    letter-spacing: .8px;
+    margin-bottom: 5px;
 }
 
 .youtube-team-card p {
-    margin: 8px 0;
-    color: var(--muted);
-    font-size: .9rem;
+    color: var(--text);
+    font-size: .92rem;
+    margin: 0 0 16px;
+    line-height: 1.6;
 }
+
+.youtube-team-card p:last-child {
+    margin-bottom: 0;
+}
+
+/* PERFILES INDIVIDUALES */
 
 .team-grid {
     display: grid;
-    grid-template-columns: repeat(3,minmax(0,1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 22px;
     margin-top: 25px;
 }
@@ -774,7 +849,7 @@ nav a:not(.btn):hover { color: var(--blue); }
 .member {
     padding: 28px 20px;
     border: 1px solid var(--border);
-    border-radius: 13px;
+    border-radius: 14px;
     background: white;
     box-shadow: var(--shadow);
     text-align: center;
@@ -783,79 +858,102 @@ nav a:not(.btn):hover { color: var(--blue); }
 
 .member:hover {
     transform: translateY(-4px);
-    box-shadow: 0 12px 32px rgba(6,36,66,.12);
+    box-shadow: 0 14px 35px rgba(6,36,66,.12);
 }
 
-.member-photo {
+.member-photo,
+.member-avatar {
     width: 150px;
     height: 150px;
+    display: grid;
+    place-items: center;
     margin: 0 auto 18px;
     border-radius: 50%;
     object-fit: cover;
     object-position: center;
     border: 4px solid var(--pale);
-    background: var(--light);
+    background: var(--pale);
+}
+
+.member-avatar {
+    color: var(--blue);
+    font-family: "Montserrat", sans-serif;
+    font-size: 2rem;
+    font-weight: 800;
 }
 
 .member h3 {
     font-family: "Montserrat", sans-serif;
     font-size: 1rem;
     margin: 0 0 12px;
+    color: var(--navy);
     overflow-wrap: anywhere;
 }
 
 .member-founder {
     display: inline-block;
-    padding: 5px 12px;
+    padding: 5px 13px;
     margin-bottom: 12px;
     border-radius: 20px;
     background: #FFF1E6;
     color: #A94B0C;
-    font-size: .72rem;
+    font-size: .7rem;
     font-weight: 800;
-    letter-spacing: .5px;
+    letter-spacing: .8px;
 }
 
 .member-tags {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 7px;
-    margin-top: 12px;
+    gap: 8px;
+    margin-top: 14px;
 }
 
 .member-tag {
     display: inline-block;
-    padding: 5px 9px;
-    border-radius: 6px;
+    padding: 6px 10px;
+    border-radius: 7px;
     background: var(--pale);
     color: var(--blue);
-    font-size: .72rem;
+    font-size: .73rem;
     font-weight: 700;
-    line-height: 1.4;
+    line-height: 1.5;
 }
 
+/* DISEÑO RESPONSIVE DEL EQUIPO */
+
 @media (max-width: 1050px) {
-    .team-area-grid {
-        grid-template-columns: repeat(2,minmax(0,1fr));
+    .team-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
 @media (max-width: 760px) {
+    .team-area-grid,
+    .youtube-team-grid {
+        grid-template-columns: 1fr;
+    }
+
     .team-grid {
-        grid-template-columns: repeat(2,minmax(0,1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 12px;
     }
 
-    .youtube-team-grid {
-        grid-template-columns: 1fr;
+    .team-area-card {
+        padding: 23px;
+    }
+
+    .team-area-card > p:first-of-type {
+        min-height: 0;
     }
 
     .member {
         padding: 22px 12px;
     }
 
-    .member-photo {
+    .member-photo,
+    .member-avatar {
         width: 115px;
         height: 115px;
     }
@@ -866,12 +964,11 @@ nav a:not(.btn):hover { color: var(--blue); }
 }
 
 @media (max-width: 380px) {
-    .team-grid,
-    .team-area-grid {
+    .team-grid {
         grid-template-columns: 1fr;
     }
 }
-
+    
 /* CONTACTO Y CANALES OFICIALES */
 
 .contact {
@@ -1622,7 +1719,9 @@ footer .social-links a:focus-visible {
 </section>
 
 
+
 <!-- EQUIPO -->
+
 <section class="section" id="equipo">
     <div class="wrap">
 
@@ -1640,13 +1739,37 @@ footer .social-links a:focus-visible {
             comunidad científica.
         </p>
 
-        <!-- Áreas operativas -->
-        <div id="team-areas"></div>
+        <!-- ÁREAS OPERATIVAS -->
 
-        <!-- Equipos de YouTube -->
-        <div id="youtube-teams"></div>
+        <h3 class="team-subtitle">Áreas operativas</h3>
 
-        <!-- Perfiles individuales -->
+        <p class="team-section-description">
+            Organizamos nuestro trabajo institucional en cuatro áreas
+            que permiten desarrollar y coordinar nuestras iniciativas.
+        </p>
+
+        <div class="team-area-grid" id="team-areas"></div>
+
+        <!-- EQUIPOS DE YOUTUBE -->
+
+        <h3 class="team-subtitle">Equipos de producción académica</h3>
+
+        <p class="team-section-description">
+            Nuestro contenido educativo se organiza en cuatro
+            especialidades de la química.
+        </p>
+
+        <div class="youtube-team-grid" id="youtube-teams"></div>
+
+        <!-- PERFILES INDIVIDUALES -->
+
+        <h3 class="team-subtitle">Integrantes</h3>
+
+        <p class="team-section-description">
+            Conoce a las personas que forman parte de Quantum Core
+            y sus responsabilidades dentro de la organización.
+        </p>
+
         <div class="team-grid" id="team-grid"></div>
 
     </div>
@@ -1864,7 +1987,7 @@ footer .social-links a:focus-visible {
 
 <!-- ARCHIVOS DE CONFIGURACIÓN -->
 
-<script src="equipo.js?v=3"></script>
+<script src="equipo.js?v=4"></script>
 <script src="novedades.js?v=3"></script>
 
 <script>
@@ -1972,6 +2095,7 @@ document.addEventListener("keydown", evento => {
     if (evento.key === "Escape") cerrarMenu();
 });
 
+
 /* EQUIPO INSTITUCIONAL */
 
 const equipoGrid = document.getElementById("team-grid");
@@ -1992,8 +2116,6 @@ if (typeof EQUIPO !== "undefined") {
             imagen.height = 150;
             imagen.loading = "lazy";
 
-            // Si todavía no se ha agregado la fotografía,
-            // se muestra un avatar con las iniciales.
             imagen.onerror = () => {
                 const avatar = crearElemento(
                     "div",
@@ -2010,17 +2132,17 @@ if (typeof EQUIPO !== "undefined") {
                 imagen.replaceWith(avatar);
             };
 
-            const titulo = crearElemento("h3", "", persona.nombre);
-
             tarjeta.appendChild(imagen);
 
             if (persona.fundador) {
                 tarjeta.appendChild(
-                    crearElemento("span", "member-founder", "FUNDADOR/A")
+                    crearElemento("span", "member-founder", "FUNDADOR")
                 );
             }
 
-            tarjeta.appendChild(titulo);
+            tarjeta.appendChild(
+                crearElemento("h3", "", persona.nombre)
+            );
 
             const etiquetas = crearElemento("div", "member-tags");
 
@@ -2054,17 +2176,23 @@ if (typeof AREAS_EQUIPO !== "undefined") {
         );
 
         tarjeta.appendChild(
-            crearElemento("strong", "", "Dirección: " + area.director)
+            crearElemento(
+                "strong",
+                "",
+                area.cargoDirector + ": " + area.director
+            )
         );
 
         tarjeta.appendChild(
-            crearElemento("p", "", "Integrantes:")
+            crearElemento("p", "", "Integrantes")
         );
 
         const lista = document.createElement("ul");
 
         area.integrantes.forEach(nombre => {
-            lista.appendChild(crearElemento("li", "", nombre));
+            lista.appendChild(
+                crearElemento("li", "", nombre)
+            );
         });
 
         tarjeta.appendChild(lista);
@@ -2090,7 +2218,7 @@ if (typeof EQUIPOS_YOUTUBE !== "undefined") {
             crearElemento(
                 "strong",
                 "",
-                "Coordinador/a de Especialidad"
+                "Coordinador de Especialidad"
             )
         );
 
@@ -2111,6 +2239,7 @@ if (typeof EQUIPOS_YOUTUBE !== "undefined") {
         youtubeTeams.appendChild(tarjeta);
     });
 }
+
 
 
 /* PROYECTOS */
