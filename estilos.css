@@ -1,9 +1,1456 @@
+/* =========================================
+   QUANTUM CORE 2.0
+   IDENTIDAD VISUAL INSTITUCIONAL
+========================================= */
 
-/*
-Quantum Core
-Sitio web institucional
+:root {
 
-Los estilos se encuentran integrados
-directamente en index.html para garantizar
-la compatibilidad entre contenido y diseño.
-*/
+    color-scheme: dark;
+
+    --bg: #030d23;
+    --navy: #061d48;
+    --blue: #0066ff;
+    --cyan: #44ede4;
+    --turquoise: #00bec8;
+    --orange: #ff862e;
+    --white: #ffffff;
+    --text: #b6cbe4;
+    --line: #92c5ff36;
+
+    --tone: var(--cyan);
+
+    --font-title: "Space Grotesk", sans-serif;
+    --font-body: "Inter", sans-serif;
+
+    scroll-padding-top: 90px;
+
+}
+
+/* =========================================
+   CONFIGURACIÓN GENERAL
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    margin: 0;
+
+    background:
+        radial-gradient(
+            ellipse at 85% 0,
+            #09376966,
+            transparent 55%
+        ),
+        var(--bg);
+
+    color: white;
+
+    font-family: var(--font-body);
+
+    font-size: 16px;
+
+    line-height: 1.6;
+
+}
+
+.wrap {
+
+    width: min(1180px, 89%);
+
+    margin: auto;
+
+}
+
+a,
+button {
+
+    font: inherit;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    color: var(--cyan);
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+
+}
+
+a:hover {
+    color: white;
+}
+
+img {
+    max-width: 100%;
+}
+
+::selection {
+
+    background: var(--cyan);
+
+    color: var(--bg);
+
+}
+
+:focus-visible {
+
+    outline: 3px solid var(--orange);
+
+    outline-offset: 4px;
+
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* =========================================
+   BARRA DE DESPLAZAMIENTO
+========================================= */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #030d23;
+}
+
+::-webkit-scrollbar-thumb {
+
+    background: linear-gradient(
+        var(--blue),
+        var(--cyan)
+    );
+
+    border-radius: 12px;
+
+}
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+.skip {
+
+    position: absolute;
+
+    left: -9999px;
+
+}
+
+.skip:focus {
+
+    left: 15px;
+
+    top: 15px;
+
+    z-index: 1000;
+
+    background: var(--bg);
+
+    padding: 12px;
+
+}
+
+/* =========================================
+   BOTONES
+========================================= */
+
+button,
+.cta,
+.outline {
+
+    display: inline-flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: #0c234388;
+
+    border: 1px solid var(--line);
+
+    padding: 12px 20px;
+
+    border-radius: 30px;
+
+    color: white;
+
+    font-size: 0.93rem;
+
+}
+
+button:hover,
+.outline:hover {
+
+    border-color: var(--cyan);
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 42px #00caff1a;
+
+}
+
+.cta {
+
+    background: linear-gradient(
+        120deg,
+        #ff7214,
+        #ff9c43
+    );
+
+    border-color: transparent;
+
+    color: #061329;
+
+    font-weight: 700;
+
+}
+
+.cta:hover {
+
+    color: #04102b;
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 0 30px #ff792455;
+
+}
+
+/* =========================================
+   ENCABEZADO
+========================================= */
+
+header {
+
+    position: sticky;
+
+    top: 0;
+
+    background: rgba(3, 14, 37, 0.85);
+
+    backdrop-filter: blur(20px);
+
+    -webkit-backdrop-filter: blur(20px);
+
+    z-index: 100;
+
+    border-bottom: 1px solid var(--line);
+
+}
+
+header .wrap,
+nav,
+.brand,
+footer .wrap,
+.social,
+.social a,
+.controls,
+#steps,
+figcaption,
+#filters,
+#groups,
+#subjects {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+}
+
+header .wrap,
+footer .wrap {
+
+    justify-content: space-between;
+
+    min-height: 82px;
+
+}
+
+/* LOGO */
+
+.brand {
+
+    font-family: var(--font-title);
+
+    font-size: 1.4rem;
+
+    font-weight: 700;
+
+    letter-spacing: -1px;
+
+    color: white;
+
+    gap: 5px;
+
+    white-space: nowrap;
+
+}
+
+.brand img {
+
+    width: 56px;
+
+    height: 56px;
+
+    object-fit: contain;
+
+    transition: 0.4s;
+
+}
+
+.brand:hover img {
+
+    transform: rotate(-12deg) scale(1.1);
+
+    filter: drop-shadow(
+        0 0 12px #00d9ff66
+    );
+
+}
+
+em {
+
+    color: var(--cyan);
+
+    font-style: normal;
+
+}
+
+/* MENÚ */
+
+nav {
+
+    gap: clamp(14px, 2vw, 32px);
+
+}
+
+nav a {
+
+    position: relative;
+
+    font-size: 0.94rem;
+
+    color: var(--text);
+
+    font-weight: 500;
+
+    padding: 7px 0;
+
+}
+
+nav a::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+
+    left: 0;
+
+    width: 0;
+
+    height: 2px;
+
+    border-radius: 10px;
+
+    background: var(--cyan);
+
+    transition: width 0.3s ease;
+
+}
+
+nav a:hover::after,
+nav a[aria-current="page"]::after {
+
+    width: 100%;
+
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+
+    color: var(--cyan);
+
+}
+
+#menu {
+    display: none;
+}
+
+/* =========================================
+   TIPOGRAFÍA
+========================================= */
+
+main {
+    min-height: 68vh;
+}
+
+section {
+
+    padding: clamp(48px, 6vw, 96px) 0;
+
+}
+
+section + section {
+
+    border-top: 1px solid var(--line);
+
+}
+
+h1,
+h2,
+h3,
+h4,
+strong {
+
+    font-family: var(--font-title);
+
+    margin: 16px 0;
+
+    line-height: 1.08;
+
+    letter-spacing: -0.045em;
+
+    text-wrap: balance;
+
+}
+
+h1 {
+
+    font-size: clamp(46px, 5.6vw, 86px);
+
+    font-weight: 700;
+
+}
+
+h2 {
+
+    font-size: clamp(34px, 4vw, 56px);
+
+    font-weight: 700;
+
+}
+
+h3,
+strong {
+
+    display: block;
+
+    font-size: clamp(22px, 2vw, 29px);
+
+    letter-spacing: -0.025em;
+
+}
+
+p {
+
+    color: var(--text);
+
+    max-width: 65ch;
+
+}
+
+small,
+.kicker,
+.card-label,
+.value-number,
+figcaption,
+.role {
+
+    font-family: monospace;
+
+    font-size: 0.78rem;
+
+    font-weight: 700;
+
+    letter-spacing: 0.12em;
+
+    text-transform: uppercase;
+
+    color: var(--tone);
+
+}
+
+small::before,
+.kicker::before {
+
+    content: "";
+
+    display: inline-block;
+
+    width: 24px;
+
+    height: 2px;
+
+    background: var(--orange);
+
+    vertical-align: middle;
+
+    margin-right: 11px;
+
+}
+
+/* =========================================
+   PORTADA PRINCIPAL
+========================================= */
+
+.hero {
+
+    position: relative;
+
+    overflow: hidden;
+
+    background:
+
+        radial-gradient(
+            ellipse at 78% 48%,
+            #0757b885,
+            transparent 48%
+        ),
+
+        linear-gradient(
+            115deg,
+            #020c20,
+            #05183a 66%,
+            #03102c
+        );
+
+    padding: 2vh 0 4vh;
+
+}
+
+.hero::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    background-image: radial-gradient(
+        #96c9ff40 0.8px,
+        transparent 1px
+    );
+
+    background-size: 28px 28px;
+
+    mask-image: linear-gradient(
+        95deg,
+        transparent,
+        #000
+    );
+
+    animation: backgroundMove 25s linear infinite;
+
+}
+
+@keyframes backgroundMove {
+
+    from {
+        background-position: 0 0;
+    }
+
+    to {
+        background-position: 56px 56px;
+    }
+
+}
+
+.hero .wrap {
+    position: relative;
+}
+
+.hero .split {
+
+    min-height: clamp(540px, 74svh, 820px);
+
+}
+
+.hero h1 {
+
+    font-size: clamp(58px, 6.2vw, 96px);
+
+    line-height: 1.04;
+
+    letter-spacing: -0.055em;
+
+    margin: 24px 0;
+
+}
+
+.hero h1 span {
+    color: var(--orange);
+}
+
+.hero h1 em {
+
+    background: linear-gradient(
+        110deg,
+        #46f7d3,
+        #30cdff
+    );
+
+    background-clip: text;
+
+    -webkit-background-clip: text;
+
+    color: transparent;
+
+}
+
+.hero p {
+
+    font-size: clamp(17px, 1.4vw, 21px);
+
+    max-width: 45ch;
+
+    margin-bottom: 26px;
+
+}
+
+.hero a {
+
+    padding: 14px 22px;
+
+    margin: 5px 6px 5px 0;
+
+}
+
+#slides article {
+
+    animation: enter 0.5s ease;
+
+}
+
+@keyframes enter {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(20px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+/* =========================================
+   ESTRUCTURAS DE COLUMNAS
+========================================= */
+
+.split,
+.grid,
+.values,
+.two-grid,
+.about-grid {
+
+    display: grid;
+
+    gap: 22px;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+}
+
+.split {
+    align-items: center;
+}
+
+.grid,
+.values {
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+}
+
+.grid,
+.values,
+.two-grid,
+#projects {
+
+    margin-top: 32px;
+
+}
+
+.grid:empty {
+    display: none;
+}
+
+/* =========================================
+   MOLÉCULA INTERACTIVA
+========================================= */
+
+figure {
+
+    margin: 0;
+
+    min-width: 0;
+
+    position: relative;
+
+}
+
+canvas {
+
+    width: 100%;
+
+    height: auto;
+
+    display: block;
+
+    aspect-ratio: 1;
+
+    cursor: grab;
+
+    touch-action: pan-y;
+
+}
+
+canvas:active {
+    cursor: grabbing;
+}
+
+figcaption {
+
+    justify-content: center;
+
+    color: #b5d7f9;
+
+    letter-spacing: 0.09em;
+
+    font-size: 11px;
+
+}
+
+figcaption button,
+.controls > button,
+dialog form button {
+
+    padding: 0;
+
+    width: 41px;
+
+    height: 41px;
+
+    font-size: 20px;
+
+}
+
+/* =========================================
+   CONTROLES DEL CARRUSEL
+========================================= */
+
+.controls {
+    gap: 18px;
+}
+
+#steps {
+    gap: 7px;
+}
+
+#steps button {
+
+    padding: 0;
+
+    width: 28px;
+
+    height: 36px;
+
+    background: transparent;
+
+    border: 0;
+
+}
+
+#steps button::after {
+
+    content: "";
+
+    width: 100%;
+
+    height: 4px;
+
+    border-radius: 6px;
+
+    background: #4c698a;
+
+    transition: 0.3s;
+
+}
+
+#steps button[aria-pressed="true"]::after {
+
+    background: var(--cyan);
+
+    box-shadow: 0 0 12px #44ede477;
+
+}
+
+#pause {
+
+    border: none;
+
+    background: transparent;
+
+    font-size: 15px;
+
+}
+
+/* =========================================
+   TARJETAS GENERALES
+========================================= */
+
+.card,
+.value,
+.identity-box,
+dialog {
+
+    padding: clamp(22px, 2.5vw, 38px);
+
+    border: 1px solid var(--line);
+
+    border-radius: 22px;
+
+    background: linear-gradient(
+        135deg,
+        #102d51,
+        #071630
+    );
+
+    color: var(--text);
+
+    font-weight: 400;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+
+}
+
+.card:hover,
+.value:hover {
+
+    transform: translateY(-6px);
+
+    border-color: var(--tone);
+
+    box-shadow:
+        0 15px 40px #00caff15;
+
+}
+
+.card h3,
+.card h2,
+.value h3,
+aside h3,
+strong,
+dialog h2 {
+
+    color: white;
+
+}
+
+.card:nth-child(3n + 2),
+.value:nth-child(even) {
+
+    --tone: #ffac63;
+
+}
+
+.card:nth-child(3n) {
+
+    --tone: #7cc9ff;
+
+}
+
+.identity-box {
+
+    align-self: center;
+
+    border-left: 4px solid var(--cyan);
+
+}
+
+.value-number {
+
+    font-size: 1.8rem;
+
+    color: var(--tone);
+
+}
+
+#total-integrantes,
+#total-especialidades,
+#total-areas {
+
+    font-size: 68px;
+
+    color: var(--tone);
+
+}
+
+#projects img {
+
+    width: min(100%, 350px);
+
+    justify-self: center;
+
+}
+
+/* =========================================
+   FILTROS Y ESPECIALIDADES
+========================================= */
+
+#filters,
+#groups,
+#subjects,
+.social,
+footer .wrap {
+
+    flex-wrap: wrap;
+
+}
+
+#filters,
+#subjects,
+.social,
+#groups {
+
+    margin: 26px 0;
+
+    gap: 10px;
+
+}
+
+#filters button[aria-pressed="true"],
+#groups button[aria-pressed="true"],
+#modes button[aria-pressed="true"],
+#choices button[aria-pressed="true"] {
+
+    background: var(--tone);
+
+    border-color: transparent;
+
+    color: #001736;
+
+}
+
+#groups button {
+
+    border-color: var(--tone);
+
+}
+
+#subjects span {
+
+    color: var(--cyan);
+
+    padding: 6px 12px;
+
+    background: #00495566;
+
+    border-radius: 9px;
+
+    font-size: 0.9rem;
+
+}
+
+/* =========================================
+   TARJETAS DE INTEGRANTES
+========================================= */
+
+.person {
+
+    position: relative;
+
+    flex-direction: column;
+
+    justify-content: flex-start;
+
+    text-align: center;
+
+    padding: 36px 18px 25px;
+
+    background:
+
+        radial-gradient(
+            ellipse at 50% 19%,
+            #14447a,
+            transparent 58%
+        ),
+
+        #081832;
+
+}
+
+.person img,
+dialog img {
+
+    width: 158px;
+
+    height: 158px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    object-position: center 30%;
+
+    border: 4px solid #0c2344;
+
+    outline: 2px solid var(--tone);
+
+    margin: 12px auto;
+
+    transition: 0.3s;
+
+}
+
+.person:hover img {
+
+    transform: scale(1.06);
+
+    box-shadow: 0 0 24px #35e8ff44;
+
+}
+
+.person small {
+
+    position: absolute;
+
+    right: 12px;
+
+    top: 12px;
+
+    background: #452718;
+
+    color: #ffba85;
+
+    padding: 6px 10px;
+
+    border-radius: 20px;
+
+    font-size: 10px;
+
+}
+
+.person small::before {
+    display: none;
+}
+
+.person strong {
+    font-size: 22px;
+}
+
+.person span {
+
+    color: var(--tone);
+
+    margin: 0 auto 18px;
+
+}
+
+.person b {
+
+    margin-top: auto;
+
+    color: white;
+
+    font-size: 14px;
+
+}
+
+/* =========================================
+   VENTANAS DE PERFILES
+========================================= */
+
+dialog {
+
+    width: min(92%, 510px);
+
+    max-height: 90vh;
+
+    text-align: center;
+
+    overflow-y: auto;
+
+}
+
+dialog[open] {
+
+    animation: enter 0.3s ease;
+
+}
+
+dialog::backdrop {
+
+    background: #000a1ccd;
+
+    backdrop-filter: blur(7px);
+
+}
+
+dialog form {
+
+    position: absolute;
+
+    right: 14px;
+
+    top: 14px;
+
+}
+
+dialog img {
+    display: block;
+}
+
+dialog h2 {
+    font-size: 32px;
+}
+
+#detail button {
+
+    color: white;
+
+    padding: 0;
+
+    border: none;
+
+    background: transparent;
+
+    text-align: left;
+
+}
+
+#detail button:hover {
+    color: var(--cyan);
+}
+
+.role {
+    margin-top: 14px;
+}
+
+/* =========================================
+   REDES SOCIALES
+========================================= */
+
+.social a {
+
+    gap: 7px;
+
+    padding: 10px 16px;
+
+    border-radius: 12px;
+
+    background: #0b2344;
+
+    border: 1px solid var(--line);
+
+    font-size: 14px;
+
+}
+
+.social a:hover {
+
+    transform: translateY(-4px);
+
+    border-color: var(--cyan);
+
+    box-shadow: 0 0 20px #35e8ff22;
+
+}
+
+/* =========================================
+   VIDEOS
+========================================= */
+
+iframe {
+
+    width: 100%;
+
+    aspect-ratio: 16/9;
+
+    border: 0;
+
+    border-radius: 14px;
+
+}
+
+/* =========================================
+   PIE DE PÁGINA
+========================================= */
+
+footer {
+
+    border-top: 1px solid var(--line);
+
+    padding: 40px 0;
+
+    background: #020a19;
+
+    font-size: 14px;
+
+    color: var(--text);
+
+}
+
+footer .wrap {
+    gap: 20px;
+}
+
+footer .social {
+    gap: 10px;
+}
+
+footer .wrap > div:not(.social) {
+    flex-basis: 65%;
+}
+
+/* =========================================
+   TABLETS
+========================================= */
+
+@media (max-width: 1000px) {
+
+    nav {
+        display: none;
+    }
+
+    nav.open {
+
+        display: grid;
+
+        position: absolute;
+
+        inset: 100% 0 auto;
+
+        background: #04132b;
+
+        padding: 24px 6%;
+
+        gap: 20px;
+
+        box-shadow: 0 20px 40px #0006;
+
+    }
+
+    #menu {
+
+        display: flex;
+
+        padding: 6px 12px;
+
+        font-size: 19px;
+
+    }
+
+    header .cta {
+        margin-left: auto;
+    }
+
+    .grid,
+    .values {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+/* =========================================
+   CELULARES
+========================================= */
+
+@media (max-width: 760px) {
+
+    .split,
+    .grid,
+    .values,
+    .about-grid,
+    .two-grid {
+
+        grid-template-columns:
+            minmax(0, 1fr);
+
+    }
+
+    header .wrap {
+
+        min-height: 64px;
+
+        gap: 6px;
+
+    }
+
+    .brand {
+
+        font-size: 17px;
+
+        gap: 2px;
+
+    }
+
+    .brand img {
+
+        width: 40px;
+
+        height: 40px;
+
+    }
+
+    header .cta {
+
+        font-size: 12px;
+
+        padding: 8px 10px;
+
+    }
+
+    #menu {
+        padding: 3px 8px;
+    }
+
+    .wrap {
+        width: 91%;
+    }
+
+    .hero {
+        padding: 38px 0 22px;
+    }
+
+    .hero .split {
+
+        gap: 6px;
+
+        min-height: auto;
+
+    }
+
+    .hero h1 {
+
+        font-size: clamp(43px, 11.5vw, 70px);
+
+        margin: 16px 0;
+
+    }
+
+    .hero p {
+
+        font-size: 16px;
+
+        margin-bottom: 12px;
+
+    }
+
+    .hero a {
+
+        font-size: 13px;
+
+        padding: 11px 13px;
+
+        margin-right: 1px;
+
+    }
+
+    .hero figure {
+
+        width: min(100%, 340px);
+
+        margin: auto;
+
+    }
+
+    .controls {
+
+        justify-content: center;
+
+        margin-top: 18px;
+
+    }
+
+    small,
+    .kicker {
+        font-size: 11px;
+    }
+
+    button {
+
+        font-size: 14px;
+
+        padding: 10px 12px;
+
+    }
+
+    #filters,
+    #groups {
+        gap: 6px;
+    }
+
+    #detail,
+    .card {
+
+        overflow-wrap: anywhere;
+
+    }
+
+    footer .social {
+        margin: 0;
+    }
+
+    figcaption {
+
+        font-size: 10px;
+
+        gap: 8px;
+
+    }
+
+}
+
+/* =========================================
+   MOVIMIENTO REDUCIDO
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+
+        transition: none !important;
+
+        animation: none !important;
+
+        scroll-behavior: auto !important;
+
+    }
+
+}
