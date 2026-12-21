@@ -1,1 +1,487 @@
 
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#030D23">
+
+    <meta name="description"
+          content="Biblioteca Quantum Core. Libros de diferentes áreas de química y exámenes de olimpiadas de acceso gratuito.">
+
+    <meta name="author" content="Quantum Core">
+
+    <title>Biblioteca | Quantum Core</title>
+
+    <!-- LOGOTIPO -->
+
+    <link rel="icon"
+          type="image/png"
+          href="Quantum-Core-Cup/quantum-core.png">
+
+    <!-- TIPOGRAFÍAS -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- ESTILOS INSTITUCIONALES -->
+
+    <link rel="stylesheet" href="estilos.css?v=20">
+
+    <!-- ARCHIVOS JAVASCRIPT -->
+
+    <script defer src="equipo.js?v=20"></script>
+
+    <script defer src="novedades.js?v=20"></script>
+
+    <script defer src="script.js?v=20"></script>
+
+    <script defer src="animaciones.js?v=20"></script>
+
+    <!-- ESTILOS EXCLUSIVOS DE BIBLIOTECA -->
+
+    <style>
+
+        .biblioteca-portada {
+            padding-top: 85px;
+            padding-bottom: 85px;
+            text-align: center;
+        }
+
+        .biblioteca-portada h1 {
+            font-family: "Space Grotesk", sans-serif;
+            font-size: clamp(36px, 6vw, 64px);
+            line-height: 1.15;
+            margin: 20px 0;
+        }
+
+        .biblioteca-introduccion {
+            max-width: 720px;
+            margin: 0 auto 45px;
+            line-height: 1.8;
+        }
+
+        .biblioteca-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 24px;
+            max-width: 950px;
+            margin: 0 auto 40px;
+        }
+
+        .biblioteca-grid .card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            padding: 40px 28px;
+            text-align: center;
+        }
+
+        .biblioteca-icono {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 85px;
+            height: 85px;
+            margin-bottom: 22px;
+            border-radius: 20px;
+            background: rgba(242, 186, 33, .08);
+            color: #F2BA21;
+        }
+
+        .biblioteca-icono svg {
+            width: 46px;
+            height: 46px;
+        }
+
+        .biblioteca-grid h3 {
+            font-size: 22px;
+            line-height: 1.4;
+            margin: 0 0 15px;
+        }
+
+        .biblioteca-grid p {
+            font-size: 15px;
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        .biblioteca-acceso {
+            margin-top: 35px;
+        }
+
+        .biblioteca-acceso .cta {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 16px 30px;
+        }
+
+        .biblioteca-acceso svg {
+            width: 22px;
+            height: 22px;
+        }
+
+        .biblioteca-nota {
+            margin-top: 18px;
+            font-size: 14px;
+            opacity: .75;
+        }
+
+        @media (max-width: 768px) {
+
+            .biblioteca-portada {
+                padding-top: 55px;
+                padding-bottom: 60px;
+            }
+
+            .biblioteca-grid {
+                grid-template-columns: 1fr;
+                max-width: 480px;
+                gap: 20px;
+            }
+
+            .biblioteca-grid .card {
+                padding: 30px 22px;
+            }
+
+            .biblioteca-grid h3 {
+                font-size: 20px;
+            }
+
+            .biblioteca-acceso .cta {
+                max-width: 100%;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ACCESIBILIDAD -->
+
+    <a class="skip" href="#inicio">
+        Saltar al contenido
+    </a>
+
+    <!-- ===================================
+         ENCABEZADO
+    ==================================== -->
+
+    <header>
+
+        <div class="wrap">
+
+            <a class="brand" href="index.html">
+
+                <img
+                    src="Quantum-Core-Cup/quantum-core.png"
+                    alt="Logotipo de Quantum Core"
+                    width="56"
+                    height="56">
+
+                Quantum <em>Core</em>
+
+            </a>
+
+            <!-- MENÚ PRINCIPAL -->
+
+            <nav id="nav" aria-label="Navegación principal">
+
+                <a href="index.html">
+                    Inicio
+                </a>
+
+                <a href="nosotros.html">
+                    Nosotros
+                </a>
+
+                <a href="proyectos.html">
+                    Proyectos
+                </a>
+
+                <a href="contenido.html">
+                    Aprende
+                </a>
+
+                <a href="biblioteca.html"
+                   aria-current="page">
+                    Biblioteca
+                </a>
+
+                <a href="equipo.html">
+                    Equipo
+                </a>
+
+                <a href="contacto.html">
+                    Contacto
+                </a>
+
+            </nav>
+
+            <!-- QUANTUM CORE CUP -->
+
+            <a class="cta"
+               data-red="qcc"
+               href="https://quantumcore-2025.github.io/Quantum-Core-Cup/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                QCC 2027 ↗
+
+            </a>
+
+            <!-- MENÚ PARA CELULARES -->
+
+            <button
+                id="menu"
+                type="button"
+                aria-expanded="false"
+                aria-controls="nav"
+                aria-label="Menú">
+
+                ☰
+
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- ===================================
+         BIBLIOTECA QUANTUM CORE
+    ==================================== -->
+
+    <main id="inicio">
+
+        <section class="wrap biblioteca-portada">
+
+            <small>
+                Recursos educativos · Acceso gratuito
+            </small>
+
+            <h1>
+
+                Biblioteca
+
+                <em>Quantum Core</em><span>.</span>
+
+            </h1>
+
+            <p class="biblioteca-introduccion">
+
+                Explora nuestra colección de recursos gratuitos
+                para el aprendizaje de la química y la
+                preparación olímpica.
+
+            </p>
+
+            <!-- CATEGORÍAS -->
+
+            <div class="biblioteca-grid">
+
+                <!-- LIBROS -->
+
+                <article class="card">
+
+                    <div class="biblioteca-icono">
+
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.5"
+                             stroke-linecap="round"
+                             stroke-linejoin="round"
+                             aria-hidden="true">
+
+                            <path d="M12 7v14"/>
+
+                            <path d="M3 18V4c4-1 7 0 9 3
+                                     2-3 5-4 9-3v14
+                                     c-4-1-7 0-9 3
+                                     -2-3-5-4-9-3Z"/>
+
+                        </svg>
+
+                    </div>
+
+                    <h3>
+
+                        Libros de diferentes áreas de química
+
+                    </h3>
+
+                    <p>
+
+                        Amplía y profundiza tus conocimientos
+                        en las distintas ramas de la química.
+
+                    </p>
+
+                </article>
+
+                <!-- EXÁMENES -->
+
+                <article class="card">
+
+                    <div class="biblioteca-icono">
+
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.5"
+                             stroke-linecap="round"
+                             stroke-linejoin="round"
+                             aria-hidden="true">
+
+                            <rect x="4" y="3"
+                                  width="16"
+                                  height="18"
+                                  rx="2"/>
+
+                            <path d="m7 8 1.5 1.5L11 7"/>
+                            <path d="M13 8h4"/>
+
+                            <path d="m7 13 1.5 1.5L11 12"/>
+                            <path d="M13 13h4"/>
+
+                            <path d="M7 18h10"/>
+
+                        </svg>
+
+                    </div>
+
+                    <h3>
+
+                        Exámenes de olimpiadas de química
+
+                    </h3>
+
+                    <p>
+
+                        Pon a prueba tus conocimientos con
+                        exámenes de competencias desafiantes.
+
+                    </p>
+
+                </article>
+
+            </div>
+
+            <!-- ACCESO A GOOGLE DRIVE -->
+
+            <div class="biblioteca-acceso">
+
+                <a class="cta"
+                   href="https://drive.google.com/drive/folders/10GFeAuJ7nUHij_ZO75Dl67SzOu9aT0Wg?usp=drive_link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.8"
+                         stroke-linecap="round"
+                         stroke-linejoin="round"
+                         aria-hidden="true">
+
+                        <path d="M3 7V5a2 2 0 0 1 2-2h5l2 3h7
+                                 a2 2 0 0 1 2 2v2"/>
+
+                        <path d="M3 7h16a2 2 0 0 1 2 2
+                                 l-2 10H3Z"/>
+
+                    </svg>
+
+                    Explorar biblioteca ↗
+
+                </a>
+
+                <p class="biblioteca-nota">
+
+                    Acceso libre y gratuito
+
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ===================================
+         PIE DE PÁGINA
+    ==================================== -->
+
+    <footer>
+
+        <div class="wrap">
+
+            <a class="brand" href="index.html">
+
+                <img
+                    src="Quantum-Core-Cup/quantum-core.png"
+                    alt="Quantum Core"
+                    width="56"
+                    height="56">
+
+                Quantum <em>Core</em>
+
+            </a>
+
+            <!-- REDES SOCIALES -->
+
+            <div class="social"></div>
+
+            <!-- CORREO -->
+
+            <a data-red="correo"
+               href="mailto:quantumcore2025@gmail.com">
+
+                quantumcore2025@gmail.com
+
+            </a>
+
+            <a href="nosotros.html#valores">
+
+                Nuestros valores
+
+            </a>
+
+            <div>
+
+                © 2025–<span id="year"></span>
+                Quantum Core · Lima, Perú
+
+            </div>
+
+            <a href="#inicio">
+
+                Volver arriba ↑
+
+            </a>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
